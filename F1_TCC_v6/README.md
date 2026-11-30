@@ -44,5 +44,3 @@ python analise_logistica.py --buffers-dias 0.25 0.5 0.75 --peso-clima-km 1000 --
 - `analise_logistica.py`: um buffer por vez;
 - `resultados/principal_v6/comparacao_cenarios.csv`: resultados dos novos experimentos (gerado na execução);
 - `resultados/sensibilidade_clima` e `resultados/sensibilidade_cultura`: relatórios e gráficos separados.
-
-Todos os tempos operacionais são **hipóteses experimentais** e não requisitos oficiais da F1. Distância geográfica da matriz original não equivale a rota efetiva por modal nem a redução comprovada de CO2e.
