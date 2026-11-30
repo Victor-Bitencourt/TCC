@@ -1,0 +1,24 @@
+﻿etapa_origem;etapa_destino;bloco_origem;bloco_destino;origem;destino;modal;distancia_da_matriz_km;distancia_modal_aprox_km;dias_disponiveis;dias_exigidos_hipotese;folga_dias;viavel;motivo
+1;2;1;1;Jeddah (Saudi Arabia);Sakhir (Bahrain);rodoviario;1258.0;1572.5;5.0;4.75;0.25;1;VIAVEL_SEGUNDO_HIPOTESES
+2;3;1;2;Sakhir (Bahrain);Melbourne (Australia);aereo;12113.0;12113.0;12.0;5.45236;6.54764;1;VIAVEL_SEGUNDO_HIPOTESES
+3;4;2;2;Melbourne (Australia);Shanghai (China);aereo;8078.0;8078.0;5.0;4.71873;0.28127;1;VIAVEL_SEGUNDO_HIPOTESES
+4;5;2;2;Shanghai (China);Suzuka (Japan);aereo;1478.0;1478.0;5.0;3.51873;1.48127;1;VIAVEL_SEGUNDO_HIPOTESES
+5;6;2;3;Suzuka (Japan);Montreal (Canada);aereo;10584.0;10584.0;12.0;5.17436;6.82564;1;VIAVEL_SEGUNDO_HIPOTESES
+6;7;3;3;Montreal (Canada);Miami (USA);rodoviario;2254.0;2817.5;19.0;6.21471;12.78529;1;VIAVEL_SEGUNDO_HIPOTESES
+7;8;3;4;Miami (USA);Silverstone (Great Britain);aereo;7044.0;7044.0;12.0;4.53073;7.46927;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Silverstone (Great Britain);Madrid (Spain);rodoviario;1306.0;1632.5;12.0;4.82059;7.17941;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Madrid (Spain);Portimão (Portugal);rodoviario;564.0;705.0;12.0;3.72941;8.27059;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Portimão (Portugal);Monaco (Monaco);aereo;1534.0;1534.0;5.0;3.52891;1.47109;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Monaco (Monaco);Monza (Italy);rodoviario;256.0;320.0;12.0;3.27647;8.72353;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Monza (Italy);Spielberg (Austria);rodoviario;457.0;571.25;5.0;3.57206;1.42794;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Spielberg (Austria);Spa-Francorchamps (Belgium);rodoviario;736.0;920.0;33.0;3.98235;29.01765;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Spa-Francorchamps (Belgium);Budapest (Hungary);rodoviario;1017.0;1271.25;5.0;4.39559;0.60441;1;VIAVEL_SEGUNDO_HIPOTESES
+15;16;4;5;Budapest (Hungary);Türkiye (Istanbul);aereo;1093.0;1093.0;12.0;3.44873;8.55127;1;VIAVEL_SEGUNDO_HIPOTESES
+16;17;5;5;Türkiye (Istanbul);Baku (Azerbaijan);aereo;1722.0;1722.0;5.0;3.56309;1.43691;1;VIAVEL_SEGUNDO_HIPOTESES
+17;18;5;6;Baku (Azerbaijan);Singapore (Singapore);aereo;6947.0;6947.0;5.0;4.51309;0.48691;1;VIAVEL_SEGUNDO_HIPOTESES
+18;19;6;7;Singapore (Singapore);Las Vegas (USA);aereo;14220.0;14220.0;12.0;5.83545;6.16455;1;VIAVEL_SEGUNDO_HIPOTESES
+19;20;7;7;Las Vegas (USA);Austin (USA);rodoviario;1760.0;2200.0;5.0;4.98824;0.01176;1;VIAVEL_SEGUNDO_HIPOTESES
+20;21;7;7;Austin (USA);Mexico City (Mexico);rodoviario;1202.0;1502.5;5.0;4.66765;0.33235;1;VIAVEL_SEGUNDO_HIPOTESES
+21;22;7;7;Mexico City (Mexico);São Paulo (Brazil);aereo;7431.0;7431.0;11.0;4.60109;6.39891;1;VIAVEL_SEGUNDO_HIPOTESES
+22;23;7;8;São Paulo (Brazil);Lusail (Qatar);aereo;11884.0;11884.0;13.0;5.41073;7.58927;1;VIAVEL_SEGUNDO_HIPOTESES
+23;24;8;8;Lusail (Qatar);Yas Island (Abu Dhabi);rodoviario;337.0;421.25;5.0;3.39559;1.60441;1;VIAVEL_SEGUNDO_HIPOTESES

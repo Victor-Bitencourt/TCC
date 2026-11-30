@@ -1,0 +1,4 @@
+﻿buffer_dias;distancia_total_km;pontos_clima;pontos_cultura;folga_minima_dias;gap_solver;status_solver;status;erro
+0.25;95727.0;5;13;0.012;0.0;0;OK;
+0.5;95781.0;5;13;0.0;0.0008085708510208206;0;OK;
+0.75;;;;;;;INVIAVEL_OU_ERRO;"SEM SOLUCAO: transicao entre posicoes 17 e 18 nao possui modal com prazo suficiente nas hipoteses atuais; verifique tempo, distancias e dados de transportes."

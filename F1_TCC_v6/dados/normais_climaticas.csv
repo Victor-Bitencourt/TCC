@@ -1,0 +1,13 @@
+circuito;mes;temperatura_maxima_media_c;estacao_referencia;periodo_normal;fonte;observacao
+Madrid (Spain);6;28.2;Madrid Retiro;1981-2010;https://www.aemet.es/es/serviciosclimaticos/datosclimatologicos/valoresclimatologicos?k=val&l=3195;Estacao urbana como proxy; nao representa o circuito diretamente
+Madrid (Spain);7;32.1;Madrid Retiro;1981-2010;https://www.aemet.es/es/serviciosclimaticos/datosclimatologicos/valoresclimatologicos?k=val&l=3195;Estacao urbana como proxy; nao representa o circuito diretamente
+Madrid (Spain);8;31.3;Madrid Retiro;1981-2010;https://www.aemet.es/es/serviciosclimaticos/datosclimatologicos/valoresclimatologicos?k=val&l=3195;Estacao urbana como proxy; nao representa o circuito diretamente
+Madrid (Spain);9;26.4;Madrid Retiro;1981-2010;https://www.aemet.es/es/serviciosclimaticos/datosclimatologicos/valoresclimatologicos?k=val&l=3195;Estacao urbana como proxy; nao representa o circuito diretamente
+Portimão (Portugal);6;26.8;Faro;1991-2020;https://www.ipma.pt/bin/file.data/climate-normal/cn_91-20_FARO.pdf;Faro usada como proxy para Portimao; requer validacao local
+Portimão (Portugal);7;29.4;Faro;1991-2020;https://www.ipma.pt/bin/file.data/climate-normal/cn_91-20_FARO.pdf;Faro usada como proxy para Portimao; requer validacao local
+Portimão (Portugal);8;29.2;Faro;1991-2020;https://www.ipma.pt/bin/file.data/climate-normal/cn_91-20_FARO.pdf;Faro usada como proxy para Portimao; requer validacao local
+Portimão (Portugal);9;26.4;Faro;1991-2020;https://www.ipma.pt/bin/file.data/climate-normal/cn_91-20_FARO.pdf;Faro usada como proxy para Portimao; requer validacao local
+Silverstone (Great Britain);6;20.71;Oxford;1991-2020;https://www.metoffice.gov.uk/research/climate/maps-and-data/location-specific-long-term-averages/gcpn7mp10;Oxford usada como proxy para Silverstone; requer validacao local
+Silverstone (Great Britain);7;23.06;Oxford;1991-2020;https://www.metoffice.gov.uk/research/climate/maps-and-data/location-specific-long-term-averages/gcpn7mp10;Oxford usada como proxy para Silverstone; requer validacao local
+Silverstone (Great Britain);8;22.50;Oxford;1991-2020;https://www.metoffice.gov.uk/research/climate/maps-and-data/location-specific-long-term-averages/gcpn7mp10;Oxford usada como proxy para Silverstone; requer validacao local
+Silverstone (Great Britain);9;19.44;Oxford;1991-2020;https://www.metoffice.gov.uk/research/climate/maps-and-data/location-specific-long-term-averages/gcpn7mp10;Oxford usada como proxy para Silverstone; requer validacao local

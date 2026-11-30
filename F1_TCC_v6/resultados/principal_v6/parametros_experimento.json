@@ -1,0 +1,25 @@
+{
+  "versao": "6 - devolutiva orientador",
+  "pesos": {
+    "clima": 1000.0,
+    "cultura": 1000.0
+  },
+  "logistica": {
+    "dias_desmontagem": 1.0,
+    "dias_montagem": 1.0,
+    "dias_aduana_internacional": 0.5,
+    "dias_buffer": 0.25,
+    "km_efetivos_por_dia_rodoviario": 850.0,
+    "multiplicador_rota_rodoviaria": 1.25,
+    "dias_terminal_rodoviario": 0.15,
+    "km_efetivos_por_dia_aereo": 5500.0,
+    "multiplicador_rota_aerea": 1.0,
+    "dias_terminal_aereo": 0.5,
+    "km_efetivos_por_dia_ferroviario": 1100.0,
+    "multiplicador_rota_ferroviaria": 1.2,
+    "dias_terminal_ferroviario": 0.3
+  },
+  "formula_objetivo": "D + lambda_clima*P_clima + lambda_cultura*P_cultura",
+  "sem_penalidade_modal": true,
+  "sem_estimativa_de_emissoes": true
+}

@@ -1,0 +1,21 @@
+{
+  "metodo": "OAT - apenas um coeficiente muda por rodada",
+  "variavel": "clima",
+  "peso_do_outro_criterio_fixo": 1000.0,
+  "pesos_testados": [
+    0.0,
+    500.0,
+    1000.0,
+    2500.0,
+    5000.0
+  ],
+  "logistica_ativa": true,
+  "dados_sha256": {
+    "circuitos.csv": "11b2cf592083a3e3a1b229a56034735286cb3006686a5f772bacb88066d97159",
+    "distancias.csv": "ef0941c23112c79c302bd7b980fa60b78e017bd778fce2c0f33eb8f2298114ad",
+    "datas_2027.csv": "ada24ae634fff9066d3ea8c8f1f2dc9b9f318776c4ef744ad4d1c4311a8bd880",
+    "eventos_culturais.csv": "980aec77ba09947f7220670579b1388ac7b8e665ce72a2485172101bba82efae",
+    "normais_climaticas.csv": "f88f4372d2f80311e58283a401142ddb90af65f160ef3d0a5b6bb6a955cdde83"
+  },
+  "data_utc": "2026-11-29T18:47:24.624331+00:00"
+}

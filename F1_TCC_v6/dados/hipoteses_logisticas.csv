@@ -1,0 +1,14 @@
+﻿parametro;valor;unidade;descricao;categoria;fonte
+dias_desmontagem;1.0;dias;Tempo de retirada do equipamento critico apos a corrida;HIPOTESE DO TCC (nao parametro oficial);
+dias_montagem;1.0;dias;Tempo de preparacao antes de iniciar o proximo fim de semana;HIPOTESE DO TCC (nao parametro oficial);
+dias_aduana_internacional;0.5;dias;Tempo adicional estimado para transferencias entre paises;HIPOTESE DO TCC (nao parametro oficial);
+dias_buffer;0.25;dias;Folga de seguranca embutida no tempo exigido;HIPOTESE DO TCC (nao parametro oficial);
+km_efetivos_por_dia_rodoviario;850;km/dia;Produtividade media hipotetica de comboios rodoviarios;HIPOTESE DO TCC (nao parametro oficial);
+multiplicador_rota_rodoviaria;1.25;adimensional;Converte distancia em linha reta em aproximacao de rota rodoviaria;HIPOTESE DO TCC (nao parametro oficial);
+dias_terminal_rodoviario;0.15;dias;Tempo de operacoes intermediarias rodoviarias;HIPOTESE DO TCC (nao parametro oficial);
+km_efetivos_por_dia_aereo;5500;km/dia;Velocidade efetiva media modelada incluindo operacoes;HIPOTESE DO TCC (nao parametro oficial);
+multiplicador_rota_aerea;1.0;adimensional;Uso da distancia da matriz como proxy aereo;HIPOTESE DO TCC (nao parametro oficial);
+dias_terminal_aereo;0.5;dias;Tempo adicional estimado de terminal aereo;HIPOTESE DO TCC (nao parametro oficial);
+km_efetivos_por_dia_ferroviario;1100;km/dia;Velocidade efetiva ferroviaria hipotetica;HIPOTESE DO TCC (nao parametro oficial);
+multiplicador_rota_ferroviaria;1.2;adimensional;Aproximacao do percurso ferroviario a partir de linha reta;HIPOTESE DO TCC (nao parametro oficial);
+dias_terminal_ferroviario;0.3;dias;Tempo de transbordo ferroviario;HIPOTESE DO TCC (nao parametro oficial);

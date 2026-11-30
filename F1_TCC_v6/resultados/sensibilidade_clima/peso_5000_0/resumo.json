@@ -1,0 +1,121 @@
+{
+  "parametros": {
+    "clima": 5000.0,
+    "cultura": 1000.0
+  },
+  "indicadores": {
+    "distancia_total_km": 95727.0,
+    "distancia_interna_blocos_km": 29653.0,
+    "distancia_entre_blocos_km": 66074.0,
+    "mudancas_de_bloco": 7,
+    "pontuacao_clima_somente_cobertura": 5,
+    "circuitos_com_avaliacao_climatica": 4,
+    "circuitos_sem_avaliacao_climatica": 20,
+    "atribuicoes_em_veto": 0,
+    "pontuacao_cultura_somente_cobertura": 13,
+    "circuitos_com_avaliacao_cultural": 14,
+    "circuitos_sem_avaliacao_cultural": 10,
+    "vetos_culturais_violados": 0,
+    "transicoes": [
+      {
+        "de": "Sakhir (Bahrain)",
+        "para": "Melbourne (Australia)",
+        "km": 12113,
+        "bloco_origem": 1,
+        "bloco_destino": 2
+      },
+      {
+        "de": "Suzuka (Japan)",
+        "para": "Montreal (Canada)",
+        "km": 10584,
+        "bloco_origem": 2,
+        "bloco_destino": 3
+      },
+      {
+        "de": "Miami (USA)",
+        "para": "Silverstone (Great Britain)",
+        "km": 7044,
+        "bloco_origem": 3,
+        "bloco_destino": 4
+      },
+      {
+        "de": "Portimão (Portugal)",
+        "para": "Türkiye (Istanbul)",
+        "km": 3282,
+        "bloco_origem": 4,
+        "bloco_destino": 5
+      },
+      {
+        "de": "Baku (Azerbaijan)",
+        "para": "Singapore (Singapore)",
+        "km": 6947,
+        "bloco_origem": 5,
+        "bloco_destino": 6
+      },
+      {
+        "de": "Singapore (Singapore)",
+        "para": "Las Vegas (USA)",
+        "km": 14220,
+        "bloco_origem": 6,
+        "bloco_destino": 7
+      },
+      {
+        "de": "São Paulo (Brazil)",
+        "para": "Lusail (Qatar)",
+        "km": 11884,
+        "bloco_origem": 7,
+        "bloco_destino": 8
+      }
+    ]
+  },
+  "solver": {
+    "status_solver": 0,
+    "mensagem_solver": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "gap_solver": 0.0,
+    "limite_inferior": 133727.0,
+    "variaveis": 858,
+    "restricoes": 248,
+    "arcos_candidatos": 900,
+    "arcos_viaveis": 756,
+    "arcos_rejeitados": 144,
+    "otimo_global_comprovado": true,
+    "funcao_objetivo_km_equivalentes": 133727.0
+  },
+  "indicadores_logisticos": {
+    "transicoes_logisticas": 23,
+    "transicoes_aereas": 11,
+    "transicoes_rodoviarias": 12,
+    "transicoes_ferroviarias": 0,
+    "distancia_matriz_em_arcos_aereos_km": 84783.0,
+    "distancia_modal_aproximada_km": 98463.0,
+    "folga_minima_dias": 0.012,
+    "folga_media_dias": 5.454,
+    "etapas_com_folga_inferior_a_1_dia": 5
+  },
+  "ordem": [
+    "Jeddah (Saudi Arabia)",
+    "Sakhir (Bahrain)",
+    "Melbourne (Australia)",
+    "Shanghai (China)",
+    "Suzuka (Japan)",
+    "Montreal (Canada)",
+    "Miami (USA)",
+    "Silverstone (Great Britain)",
+    "Spa-Francorchamps (Belgium)",
+    "Budapest (Hungary)",
+    "Spielberg (Austria)",
+    "Monza (Italy)",
+    "Monaco (Monaco)",
+    "Madrid (Spain)",
+    "Portimão (Portugal)",
+    "Türkiye (Istanbul)",
+    "Baku (Azerbaijan)",
+    "Singapore (Singapore)",
+    "Las Vegas (USA)",
+    "Austin (USA)",
+    "Mexico City (Mexico)",
+    "São Paulo (Brazil)",
+    "Lusail (Qatar)",
+    "Yas Island (Abu Dhabi)"
+  ]
+}

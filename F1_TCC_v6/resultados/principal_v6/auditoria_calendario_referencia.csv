@@ -1,0 +1,24 @@
+﻿posicao;origem;destino;intervalo_disponivel_dias;distancia_matriz_km;viavel_algum_modal;modal_aprox;dias_exigidos;folga_dias;observacao
+1;Sakhir (Bahrain);Jeddah (Saudi Arabia);5.0;1258.0;1;rodoviario;4.75;0.25;Teste da carga critica, NAO certificacao real de fretamento
+2;Jeddah (Saudi Arabia);Melbourne (Australia);12.0;12817.0;1;aereo;5.58036;6.41964;Teste da carga critica, NAO certificacao real de fretamento
+3;Melbourne (Australia);Suzuka (Japan);5.0;8130.0;1;aereo;4.72818;0.27182;Teste da carga critica, NAO certificacao real de fretamento
+4;Suzuka (Japan);Shanghai (China);5.0;1478.0;1;aereo;3.51873;1.48127;Teste da carga critica, NAO certificacao real de fretamento
+5;Shanghai (China);Miami (USA);12.0;13248.0;1;aereo;5.65873;6.34127;Teste da carga critica, NAO certificacao real de fretamento
+6;Miami (USA);Montreal (Canada);19.0;2254.0;1;rodoviario;6.21471;12.78529;Teste da carga critica, NAO certificacao real de fretamento
+7;Montreal (Canada);Monaco (Monaco);12.0;6122.0;1;aereo;4.36309;7.63691;Teste da carga critica, NAO certificacao real de fretamento
+8;Monaco (Monaco);Portimão (Portugal);12.0;1534.0;1;rodoviario;5.15588;6.84412;Teste da carga critica, NAO certificacao real de fretamento
+9;Portimão (Portugal);Silverstone (Great Britain);12.0;1755.0;1;rodoviario;5.48088;6.51912;Teste da carga critica, NAO certificacao real de fretamento
+10;Silverstone (Great Britain);Spielberg (Austria);5.0;1255.0;1;rodoviario;4.74559;0.25441;Teste da carga critica, NAO certificacao real de fretamento
+11;Spielberg (Austria);Spa-Francorchamps (Belgium);12.0;736.0;1;rodoviario;3.98235;8.01765;Teste da carga critica, NAO certificacao real de fretamento
+12;Spa-Francorchamps (Belgium);Budapest (Hungary);5.0;1017.0;1;rodoviario;4.39559;0.60441;Teste da carga critica, NAO certificacao real de fretamento
+13;Budapest (Hungary);Monza (Italy);33.0;792.0;1;rodoviario;4.06471;28.93529;Teste da carga critica, NAO certificacao real de fretamento
+14;Monza (Italy);Madrid (Spain);5.0;1192.0;1;rodoviario;4.65294;0.34706;Teste da carga critica, NAO certificacao real de fretamento
+15;Madrid (Spain);Baku (Azerbaijan);12.0;4454.0;1;aereo;4.05982;7.94018;Teste da carga critica, NAO certificacao real de fretamento
+16;Baku (Azerbaijan);Türkiye (Istanbul);5.0;1722.0;1;aereo;3.56309;1.43691;Teste da carga critica, NAO certificacao real de fretamento
+17;Türkiye (Istanbul);Singapore (Singapore);5.0;8613.0;1;aereo;4.816;0.184;Teste da carga critica, NAO certificacao real de fretamento
+18;Singapore (Singapore);Austin (USA);12.0;15843.0;1;aereo;6.13055;5.86945;Teste da carga critica, NAO certificacao real de fretamento
+19;Austin (USA);Mexico City (Mexico);5.0;1202.0;1;rodoviario;4.66765;0.33235;Teste da carga critica, NAO certificacao real de fretamento
+20;Mexico City (Mexico);São Paulo (Brazil);5.0;7431.0;1;aereo;4.60109;0.39891;Teste da carga critica, NAO certificacao real de fretamento
+21;São Paulo (Brazil);Las Vegas (USA);11.0;9788.0;1;aereo;5.02964;5.97036;Teste da carga critica, NAO certificacao real de fretamento
+22;Las Vegas (USA);Lusail (Qatar);13.0;13023.0;1;aereo;5.61782;7.38218;Teste da carga critica, NAO certificacao real de fretamento
+23;Lusail (Qatar);Yas Island (Abu Dhabi);5.0;337.0;1;rodoviario;3.39559;1.60441;Teste da carga critica, NAO certificacao real de fretamento

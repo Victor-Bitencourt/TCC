@@ -1,0 +1,901 @@
+﻿etapa_origem;etapa_destino;bloco_origem;bloco_destino;origem;destino;modal;distancia_da_matriz_km;distancia_modal_aprox_km;dias_disponiveis;dias_exigidos_hipotese;folga_dias;viavel;motivo
+1;2;1;1;Sakhir (Bahrain);Jeddah (Saudi Arabia);rodoviario;1258.0;1572.5;5.0;4.75;0.25;1;VIAVEL_SEGUNDO_HIPOTESES
+1;2;1;1;Sakhir (Bahrain);Jeddah (Saudi Arabia);aereo;1258.0;1258.0;5.0;3.47873;1.52127;1;VIAVEL_SEGUNDO_HIPOTESES
+1;2;1;1;Jeddah (Saudi Arabia);Sakhir (Bahrain);rodoviario;1258.0;1572.5;5.0;4.75;0.25;1;VIAVEL_SEGUNDO_HIPOTESES
+1;2;1;1;Jeddah (Saudi Arabia);Sakhir (Bahrain);aereo;1258.0;1258.0;5.0;3.47873;1.52127;1;VIAVEL_SEGUNDO_HIPOTESES
+2;3;1;2;Sakhir (Bahrain);Melbourne (Australia);rodoviario;12113.0;15141.25;12.0;20.71324;-8.71324;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+2;3;1;2;Sakhir (Bahrain);Melbourne (Australia);aereo;12113.0;12113.0;12.0;5.45236;6.54764;1;VIAVEL_SEGUNDO_HIPOTESES
+2;3;1;2;Sakhir (Bahrain);Suzuka (Japan);rodoviario;8054.0;10067.5;12.0;14.74412;-2.74412;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+2;3;1;2;Sakhir (Bahrain);Suzuka (Japan);aereo;8054.0;8054.0;12.0;4.71436;7.28564;1;VIAVEL_SEGUNDO_HIPOTESES
+2;3;1;2;Sakhir (Bahrain);Shanghai (China);rodoviario;6805.0;8506.25;12.0;12.90735;-0.90735;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+2;3;1;2;Sakhir (Bahrain);Shanghai (China);aereo;6805.0;6805.0;12.0;4.48727;7.51273;1;VIAVEL_SEGUNDO_HIPOTESES
+2;3;1;2;Jeddah (Saudi Arabia);Melbourne (Australia);rodoviario;12817.0;16021.25;12.0;21.74853;-9.74853;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+2;3;1;2;Jeddah (Saudi Arabia);Melbourne (Australia);aereo;12817.0;12817.0;12.0;5.58036;6.41964;1;VIAVEL_SEGUNDO_HIPOTESES
+2;3;1;2;Jeddah (Saudi Arabia);Suzuka (Japan);rodoviario;9293.0;11616.25;12.0;16.56618;-4.56618;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+2;3;1;2;Jeddah (Saudi Arabia);Suzuka (Japan);aereo;9293.0;9293.0;12.0;4.93964;7.06036;1;VIAVEL_SEGUNDO_HIPOTESES
+2;3;1;2;Jeddah (Saudi Arabia);Shanghai (China);rodoviario;8062.0;10077.5;12.0;14.75588;-2.75588;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+2;3;1;2;Jeddah (Saudi Arabia);Shanghai (China);aereo;8062.0;8062.0;12.0;4.71582;7.28418;1;VIAVEL_SEGUNDO_HIPOTESES
+3;4;2;2;Melbourne (Australia);Suzuka (Japan);rodoviario;8130.0;10162.5;5.0;14.85588;-9.85588;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+3;4;2;2;Melbourne (Australia);Suzuka (Japan);aereo;8130.0;8130.0;5.0;4.72818;0.27182;1;VIAVEL_SEGUNDO_HIPOTESES
+3;4;2;2;Melbourne (Australia);Shanghai (China);rodoviario;8078.0;10097.5;5.0;14.77941;-9.77941;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+3;4;2;2;Melbourne (Australia);Shanghai (China);aereo;8078.0;8078.0;5.0;4.71873;0.28127;1;VIAVEL_SEGUNDO_HIPOTESES
+3;4;2;2;Suzuka (Japan);Melbourne (Australia);rodoviario;8130.0;10162.5;5.0;14.85588;-9.85588;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+3;4;2;2;Suzuka (Japan);Melbourne (Australia);aereo;8130.0;8130.0;5.0;4.72818;0.27182;1;VIAVEL_SEGUNDO_HIPOTESES
+3;4;2;2;Suzuka (Japan);Shanghai (China);rodoviario;1478.0;1847.5;5.0;5.07353;-0.07353;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+3;4;2;2;Suzuka (Japan);Shanghai (China);aereo;1478.0;1478.0;5.0;3.51873;1.48127;1;VIAVEL_SEGUNDO_HIPOTESES
+3;4;2;2;Shanghai (China);Melbourne (Australia);rodoviario;8078.0;10097.5;5.0;14.77941;-9.77941;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+3;4;2;2;Shanghai (China);Melbourne (Australia);aereo;8078.0;8078.0;5.0;4.71873;0.28127;1;VIAVEL_SEGUNDO_HIPOTESES
+3;4;2;2;Shanghai (China);Suzuka (Japan);rodoviario;1478.0;1847.5;5.0;5.07353;-0.07353;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+3;4;2;2;Shanghai (China);Suzuka (Japan);aereo;1478.0;1478.0;5.0;3.51873;1.48127;1;VIAVEL_SEGUNDO_HIPOTESES
+4;5;2;2;Melbourne (Australia);Suzuka (Japan);rodoviario;8130.0;10162.5;5.0;14.85588;-9.85588;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+4;5;2;2;Melbourne (Australia);Suzuka (Japan);aereo;8130.0;8130.0;5.0;4.72818;0.27182;1;VIAVEL_SEGUNDO_HIPOTESES
+4;5;2;2;Melbourne (Australia);Shanghai (China);rodoviario;8078.0;10097.5;5.0;14.77941;-9.77941;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+4;5;2;2;Melbourne (Australia);Shanghai (China);aereo;8078.0;8078.0;5.0;4.71873;0.28127;1;VIAVEL_SEGUNDO_HIPOTESES
+4;5;2;2;Suzuka (Japan);Melbourne (Australia);rodoviario;8130.0;10162.5;5.0;14.85588;-9.85588;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+4;5;2;2;Suzuka (Japan);Melbourne (Australia);aereo;8130.0;8130.0;5.0;4.72818;0.27182;1;VIAVEL_SEGUNDO_HIPOTESES
+4;5;2;2;Suzuka (Japan);Shanghai (China);rodoviario;1478.0;1847.5;5.0;5.07353;-0.07353;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+4;5;2;2;Suzuka (Japan);Shanghai (China);aereo;1478.0;1478.0;5.0;3.51873;1.48127;1;VIAVEL_SEGUNDO_HIPOTESES
+4;5;2;2;Shanghai (China);Melbourne (Australia);rodoviario;8078.0;10097.5;5.0;14.77941;-9.77941;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+4;5;2;2;Shanghai (China);Melbourne (Australia);aereo;8078.0;8078.0;5.0;4.71873;0.28127;1;VIAVEL_SEGUNDO_HIPOTESES
+4;5;2;2;Shanghai (China);Suzuka (Japan);rodoviario;1478.0;1847.5;5.0;5.07353;-0.07353;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+4;5;2;2;Shanghai (China);Suzuka (Japan);aereo;1478.0;1478.0;5.0;3.51873;1.48127;1;VIAVEL_SEGUNDO_HIPOTESES
+5;6;2;3;Melbourne (Australia);Miami (USA);rodoviario;15594.0;19492.5;12.0;25.83235;-13.83235;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+5;6;2;3;Melbourne (Australia);Miami (USA);aereo;15594.0;15594.0;12.0;6.08527;5.91473;1;VIAVEL_SEGUNDO_HIPOTESES
+5;6;2;3;Melbourne (Australia);Montreal (Canada);rodoviario;16741.0;20926.25;12.0;27.51912;-15.51912;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+5;6;2;3;Melbourne (Australia);Montreal (Canada);aereo;16741.0;16741.0;12.0;6.29382;5.70618;1;VIAVEL_SEGUNDO_HIPOTESES
+5;6;2;3;Suzuka (Japan);Miami (USA);rodoviario;12224.0;15280.0;12.0;20.87647;-8.87647;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+5;6;2;3;Suzuka (Japan);Miami (USA);aereo;12224.0;12224.0;12.0;5.47255;6.52745;1;VIAVEL_SEGUNDO_HIPOTESES
+5;6;2;3;Suzuka (Japan);Montreal (Canada);rodoviario;10584.0;13230.0;12.0;18.46471;-6.46471;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+5;6;2;3;Suzuka (Japan);Montreal (Canada);aereo;10584.0;10584.0;12.0;5.17436;6.82564;1;VIAVEL_SEGUNDO_HIPOTESES
+5;6;2;3;Shanghai (China);Miami (USA);rodoviario;13248.0;16560.0;12.0;22.38235;-10.38235;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+5;6;2;3;Shanghai (China);Miami (USA);aereo;13248.0;13248.0;12.0;5.65873;6.34127;1;VIAVEL_SEGUNDO_HIPOTESES
+5;6;2;3;Shanghai (China);Montreal (Canada);rodoviario;11342.0;14177.5;12.0;19.57941;-7.57941;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+5;6;2;3;Shanghai (China);Montreal (Canada);aereo;11342.0;11342.0;12.0;5.31218;6.68782;1;VIAVEL_SEGUNDO_HIPOTESES
+6;7;3;3;Miami (USA);Montreal (Canada);rodoviario;2254.0;2817.5;19.0;6.21471;12.78529;1;VIAVEL_SEGUNDO_HIPOTESES
+6;7;3;3;Miami (USA);Montreal (Canada);aereo;2254.0;2254.0;19.0;3.65982;15.34018;1;VIAVEL_SEGUNDO_HIPOTESES
+6;7;3;3;Montreal (Canada);Miami (USA);rodoviario;2254.0;2817.5;19.0;6.21471;12.78529;1;VIAVEL_SEGUNDO_HIPOTESES
+6;7;3;3;Montreal (Canada);Miami (USA);aereo;2254.0;2254.0;19.0;3.65982;15.34018;1;VIAVEL_SEGUNDO_HIPOTESES
+7;8;3;4;Miami (USA);Monaco (Monaco);rodoviario;7871.0;9838.75;12.0;14.475;-2.475;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+7;8;3;4;Miami (USA);Monaco (Monaco);aereo;7871.0;7871.0;12.0;4.68109;7.31891;1;VIAVEL_SEGUNDO_HIPOTESES
+7;8;3;4;Miami (USA);Portimão (Portugal);rodoviario;6740.0;8425.0;12.0;12.81176;-0.81176;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+7;8;3;4;Miami (USA);Portimão (Portugal);aereo;6740.0;6740.0;12.0;4.47545;7.52455;1;VIAVEL_SEGUNDO_HIPOTESES
+7;8;3;4;Miami (USA);Silverstone (Great Britain);rodoviario;7044.0;8805.0;12.0;13.25882;-1.25882;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+7;8;3;4;Miami (USA);Silverstone (Great Britain);aereo;7044.0;7044.0;12.0;4.53073;7.46927;1;VIAVEL_SEGUNDO_HIPOTESES
+7;8;3;4;Miami (USA);Spielberg (Austria);rodoviario;8279.0;10348.75;12.0;15.075;-3.075;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+7;8;3;4;Miami (USA);Spielberg (Austria);aereo;8279.0;8279.0;12.0;4.75527;7.24473;1;VIAVEL_SEGUNDO_HIPOTESES
+7;8;3;4;Miami (USA);Spa-Francorchamps (Belgium);rodoviario;7557.0;9446.25;12.0;14.01324;-2.01324;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+7;8;3;4;Miami (USA);Spa-Francorchamps (Belgium);aereo;7557.0;7557.0;12.0;4.624;7.376;1;VIAVEL_SEGUNDO_HIPOTESES
+7;8;3;4;Miami (USA);Budapest (Hungary);rodoviario;8574.0;10717.5;12.0;15.50882;-3.50882;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+7;8;3;4;Miami (USA);Budapest (Hungary);aereo;8574.0;8574.0;12.0;4.80891;7.19109;1;VIAVEL_SEGUNDO_HIPOTESES
+7;8;3;4;Miami (USA);Monza (Italy);rodoviario;7945.0;9931.25;12.0;14.58382;-2.58382;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+7;8;3;4;Miami (USA);Monza (Italy);aereo;7945.0;7945.0;12.0;4.69455;7.30545;1;VIAVEL_SEGUNDO_HIPOTESES
+7;8;3;4;Miami (USA);Madrid (Spain);rodoviario;7088.0;8860.0;12.0;13.32353;-1.32353;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+7;8;3;4;Miami (USA);Madrid (Spain);aereo;7088.0;7088.0;12.0;4.53873;7.46127;1;VIAVEL_SEGUNDO_HIPOTESES
+7;8;3;4;Montreal (Canada);Monaco (Monaco);rodoviario;6122.0;7652.5;12.0;11.90294;0.09706;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+7;8;3;4;Montreal (Canada);Monaco (Monaco);aereo;6122.0;6122.0;12.0;4.36309;7.63691;1;VIAVEL_SEGUNDO_HIPOTESES
+7;8;3;4;Montreal (Canada);Portimão (Portugal);rodoviario;5345.0;6681.25;12.0;10.76029;1.23971;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+7;8;3;4;Montreal (Canada);Portimão (Portugal);aereo;5345.0;5345.0;12.0;4.22182;7.77818;1;VIAVEL_SEGUNDO_HIPOTESES
+7;8;3;4;Montreal (Canada);Silverstone (Great Britain);rodoviario;5137.0;6421.25;12.0;10.45441;1.54559;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+7;8;3;4;Montreal (Canada);Silverstone (Great Britain);aereo;5137.0;5137.0;12.0;4.184;7.816;1;VIAVEL_SEGUNDO_HIPOTESES
+7;8;3;4;Montreal (Canada);Spielberg (Austria);rodoviario;6390.0;7987.5;12.0;12.29706;-0.29706;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+7;8;3;4;Montreal (Canada);Spielberg (Austria);aereo;6390.0;6390.0;12.0;4.41182;7.58818;1;VIAVEL_SEGUNDO_HIPOTESES
+7;8;3;4;Montreal (Canada);Spa-Francorchamps (Belgium);rodoviario;5655.0;7068.75;12.0;11.21618;0.78382;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+7;8;3;4;Montreal (Canada);Spa-Francorchamps (Belgium);aereo;5655.0;5655.0;12.0;4.27818;7.72182;1;VIAVEL_SEGUNDO_HIPOTESES
+7;8;3;4;Montreal (Canada);Budapest (Hungary);rodoviario;6644.0;8305.0;12.0;12.67059;-0.67059;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+7;8;3;4;Montreal (Canada);Budapest (Hungary);aereo;6644.0;6644.0;12.0;4.458;7.542;1;VIAVEL_SEGUNDO_HIPOTESES
+7;8;3;4;Montreal (Canada);Monza (Italy);rodoviario;6135.0;7668.75;12.0;11.92206;0.07794;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+7;8;3;4;Montreal (Canada);Monza (Italy);aereo;6135.0;6135.0;12.0;4.36545;7.63455;1;VIAVEL_SEGUNDO_HIPOTESES
+7;8;3;4;Montreal (Canada);Madrid (Spain);rodoviario;5531.0;6913.75;12.0;11.03382;0.96618;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+7;8;3;4;Montreal (Canada);Madrid (Spain);aereo;5531.0;5531.0;12.0;4.25564;7.74436;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Monaco (Monaco);Portimão (Portugal);rodoviario;1534.0;1917.5;12.0;5.15588;6.84412;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Monaco (Monaco);Portimão (Portugal);aereo;1534.0;1534.0;12.0;3.52891;8.47109;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Monaco (Monaco);Silverstone (Great Britain);rodoviario;1119.0;1398.75;12.0;4.54559;7.45441;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Monaco (Monaco);Silverstone (Great Britain);aereo;1119.0;1119.0;12.0;3.45345;8.54655;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Monaco (Monaco);Spielberg (Austria);rodoviario;691.0;863.75;12.0;3.91618;8.08382;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Monaco (Monaco);Spielberg (Austria);aereo;691.0;691.0;12.0;3.37564;8.62436;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Monaco (Monaco);Spa-Francorchamps (Belgium);rodoviario;753.0;941.25;12.0;4.00735;7.99265;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Monaco (Monaco);Spa-Francorchamps (Belgium);aereo;753.0;753.0;12.0;3.38691;8.61309;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Monaco (Monaco);Budapest (Hungary);rodoviario;1013.0;1266.25;12.0;4.38971;7.61029;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Monaco (Monaco);Budapest (Hungary);aereo;1013.0;1013.0;12.0;3.43418;8.56582;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Monaco (Monaco);Monza (Italy);rodoviario;256.0;320.0;12.0;3.27647;8.72353;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Monaco (Monaco);Monza (Italy);aereo;256.0;256.0;12.0;3.29655;8.70345;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Monaco (Monaco);Madrid (Spain);rodoviario;980.0;1225.0;12.0;4.34118;7.65882;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Monaco (Monaco);Madrid (Spain);aereo;980.0;980.0;12.0;3.42818;8.57182;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Portimão (Portugal);Monaco (Monaco);rodoviario;1534.0;1917.5;12.0;5.15588;6.84412;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Portimão (Portugal);Monaco (Monaco);aereo;1534.0;1534.0;12.0;3.52891;8.47109;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Portimão (Portugal);Silverstone (Great Britain);rodoviario;1755.0;2193.75;12.0;5.48088;6.51912;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Portimão (Portugal);Silverstone (Great Britain);aereo;1755.0;1755.0;12.0;3.56909;8.43091;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Portimão (Portugal);Spielberg (Austria);rodoviario;2211.0;2763.75;12.0;6.15147;5.84853;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Portimão (Portugal);Spielberg (Austria);aereo;2211.0;2211.0;12.0;3.652;8.348;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Portimão (Portugal);Spa-Francorchamps (Belgium);rodoviario;1871.0;2338.75;12.0;5.65147;6.34853;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Portimão (Portugal);Spa-Francorchamps (Belgium);aereo;1871.0;1871.0;12.0;3.59018;8.40982;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Portimão (Portugal);Budapest (Hungary);rodoviario;2543.0;3178.75;12.0;6.63971;5.36029;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Portimão (Portugal);Budapest (Hungary);aereo;2543.0;2543.0;12.0;3.71236;8.28764;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Portimão (Portugal);Monza (Italy);rodoviario;1755.0;2193.75;12.0;5.48088;6.51912;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Portimão (Portugal);Monza (Italy);aereo;1755.0;1755.0;12.0;3.56909;8.43091;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Portimão (Portugal);Madrid (Spain);rodoviario;564.0;705.0;12.0;3.72941;8.27059;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Portimão (Portugal);Madrid (Spain);aereo;564.0;564.0;12.0;3.35255;8.64745;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Silverstone (Great Britain);Monaco (Monaco);rodoviario;1119.0;1398.75;12.0;4.54559;7.45441;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Silverstone (Great Britain);Monaco (Monaco);aereo;1119.0;1119.0;12.0;3.45345;8.54655;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Silverstone (Great Britain);Portimão (Portugal);rodoviario;1755.0;2193.75;12.0;5.48088;6.51912;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Silverstone (Great Britain);Portimão (Portugal);aereo;1755.0;1755.0;12.0;3.56909;8.43091;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Silverstone (Great Britain);Spielberg (Austria);rodoviario;1255.0;1568.75;12.0;4.74559;7.25441;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Silverstone (Great Britain);Spielberg (Austria);aereo;1255.0;1255.0;12.0;3.47818;8.52182;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Silverstone (Great Britain);Spa-Francorchamps (Belgium);rodoviario;519.0;648.75;12.0;3.66324;8.33676;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Silverstone (Great Britain);Spa-Francorchamps (Belgium);aereo;519.0;519.0;12.0;3.34436;8.65564;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Silverstone (Great Britain);Budapest (Hungary);rodoviario;1531.0;1913.75;12.0;5.15147;6.84853;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Silverstone (Great Britain);Budapest (Hungary);aereo;1531.0;1531.0;12.0;3.52836;8.47164;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Silverstone (Great Britain);Monza (Italy);rodoviario;1039.0;1298.75;12.0;4.42794;7.57206;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Silverstone (Great Britain);Monza (Italy);aereo;1039.0;1039.0;12.0;3.43891;8.56109;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Silverstone (Great Britain);Madrid (Spain);rodoviario;1306.0;1632.5;12.0;4.82059;7.17941;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Silverstone (Great Britain);Madrid (Spain);aereo;1306.0;1306.0;12.0;3.48745;8.51255;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Spielberg (Austria);Monaco (Monaco);rodoviario;691.0;863.75;12.0;3.91618;8.08382;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Spielberg (Austria);Monaco (Monaco);aereo;691.0;691.0;12.0;3.37564;8.62436;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Spielberg (Austria);Portimão (Portugal);rodoviario;2211.0;2763.75;12.0;6.15147;5.84853;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Spielberg (Austria);Portimão (Portugal);aereo;2211.0;2211.0;12.0;3.652;8.348;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Spielberg (Austria);Silverstone (Great Britain);rodoviario;1255.0;1568.75;12.0;4.74559;7.25441;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Spielberg (Austria);Silverstone (Great Britain);aereo;1255.0;1255.0;12.0;3.47818;8.52182;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Spielberg (Austria);Spa-Francorchamps (Belgium);rodoviario;736.0;920.0;12.0;3.98235;8.01765;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Spielberg (Austria);Spa-Francorchamps (Belgium);aereo;736.0;736.0;12.0;3.38382;8.61618;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Spielberg (Austria);Budapest (Hungary);rodoviario;340.0;425.0;12.0;3.4;8.6;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Spielberg (Austria);Budapest (Hungary);aereo;340.0;340.0;12.0;3.31182;8.68818;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Spielberg (Austria);Monza (Italy);rodoviario;457.0;571.25;12.0;3.57206;8.42794;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Spielberg (Austria);Monza (Italy);aereo;457.0;457.0;12.0;3.33309;8.66691;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Spielberg (Austria);Madrid (Spain);rodoviario;1649.0;2061.25;12.0;5.325;6.675;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Spielberg (Austria);Madrid (Spain);aereo;1649.0;1649.0;12.0;3.54982;8.45018;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Spa-Francorchamps (Belgium);Monaco (Monaco);rodoviario;753.0;941.25;12.0;4.00735;7.99265;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Spa-Francorchamps (Belgium);Monaco (Monaco);aereo;753.0;753.0;12.0;3.38691;8.61309;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Spa-Francorchamps (Belgium);Portimão (Portugal);rodoviario;1871.0;2338.75;12.0;5.65147;6.34853;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Spa-Francorchamps (Belgium);Portimão (Portugal);aereo;1871.0;1871.0;12.0;3.59018;8.40982;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Spa-Francorchamps (Belgium);Silverstone (Great Britain);rodoviario;519.0;648.75;12.0;3.66324;8.33676;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Spa-Francorchamps (Belgium);Silverstone (Great Britain);aereo;519.0;519.0;12.0;3.34436;8.65564;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Spa-Francorchamps (Belgium);Spielberg (Austria);rodoviario;736.0;920.0;12.0;3.98235;8.01765;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Spa-Francorchamps (Belgium);Spielberg (Austria);aereo;736.0;736.0;12.0;3.38382;8.61618;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Spa-Francorchamps (Belgium);Budapest (Hungary);rodoviario;1017.0;1271.25;12.0;4.39559;7.60441;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Spa-Francorchamps (Belgium);Budapest (Hungary);aereo;1017.0;1017.0;12.0;3.43491;8.56509;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Spa-Francorchamps (Belgium);Monza (Italy);rodoviario;590.0;737.5;12.0;3.76765;8.23235;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Spa-Francorchamps (Belgium);Monza (Italy);aereo;590.0;590.0;12.0;3.35727;8.64273;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Spa-Francorchamps (Belgium);Madrid (Spain);rodoviario;1334.0;1667.5;12.0;4.86176;7.13824;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Spa-Francorchamps (Belgium);Madrid (Spain);aereo;1334.0;1334.0;12.0;3.49255;8.50745;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Budapest (Hungary);Monaco (Monaco);rodoviario;1013.0;1266.25;12.0;4.38971;7.61029;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Budapest (Hungary);Monaco (Monaco);aereo;1013.0;1013.0;12.0;3.43418;8.56582;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Budapest (Hungary);Portimão (Portugal);rodoviario;2543.0;3178.75;12.0;6.63971;5.36029;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Budapest (Hungary);Portimão (Portugal);aereo;2543.0;2543.0;12.0;3.71236;8.28764;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Budapest (Hungary);Silverstone (Great Britain);rodoviario;1531.0;1913.75;12.0;5.15147;6.84853;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Budapest (Hungary);Silverstone (Great Britain);aereo;1531.0;1531.0;12.0;3.52836;8.47164;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Budapest (Hungary);Spielberg (Austria);rodoviario;340.0;425.0;12.0;3.4;8.6;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Budapest (Hungary);Spielberg (Austria);aereo;340.0;340.0;12.0;3.31182;8.68818;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Budapest (Hungary);Spa-Francorchamps (Belgium);rodoviario;1017.0;1271.25;12.0;4.39559;7.60441;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Budapest (Hungary);Spa-Francorchamps (Belgium);aereo;1017.0;1017.0;12.0;3.43491;8.56509;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Budapest (Hungary);Monza (Italy);rodoviario;792.0;990.0;12.0;4.06471;7.93529;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Budapest (Hungary);Monza (Italy);aereo;792.0;792.0;12.0;3.394;8.606;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Budapest (Hungary);Madrid (Spain);rodoviario;1983.0;2478.75;12.0;5.81618;6.18382;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Budapest (Hungary);Madrid (Spain);aereo;1983.0;1983.0;12.0;3.61055;8.38945;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Monza (Italy);Monaco (Monaco);rodoviario;256.0;320.0;12.0;3.27647;8.72353;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Monza (Italy);Monaco (Monaco);aereo;256.0;256.0;12.0;3.29655;8.70345;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Monza (Italy);Portimão (Portugal);rodoviario;1755.0;2193.75;12.0;5.48088;6.51912;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Monza (Italy);Portimão (Portugal);aereo;1755.0;1755.0;12.0;3.56909;8.43091;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Monza (Italy);Silverstone (Great Britain);rodoviario;1039.0;1298.75;12.0;4.42794;7.57206;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Monza (Italy);Silverstone (Great Britain);aereo;1039.0;1039.0;12.0;3.43891;8.56109;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Monza (Italy);Spielberg (Austria);rodoviario;457.0;571.25;12.0;3.57206;8.42794;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Monza (Italy);Spielberg (Austria);aereo;457.0;457.0;12.0;3.33309;8.66691;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Monza (Italy);Spa-Francorchamps (Belgium);rodoviario;590.0;737.5;12.0;3.76765;8.23235;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Monza (Italy);Spa-Francorchamps (Belgium);aereo;590.0;590.0;12.0;3.35727;8.64273;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Monza (Italy);Budapest (Hungary);rodoviario;792.0;990.0;12.0;4.06471;7.93529;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Monza (Italy);Budapest (Hungary);aereo;792.0;792.0;12.0;3.394;8.606;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Monza (Italy);Madrid (Spain);rodoviario;1192.0;1490.0;12.0;4.65294;7.34706;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Monza (Italy);Madrid (Spain);aereo;1192.0;1192.0;12.0;3.46673;8.53327;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Madrid (Spain);Monaco (Monaco);rodoviario;980.0;1225.0;12.0;4.34118;7.65882;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Madrid (Spain);Monaco (Monaco);aereo;980.0;980.0;12.0;3.42818;8.57182;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Madrid (Spain);Portimão (Portugal);rodoviario;564.0;705.0;12.0;3.72941;8.27059;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Madrid (Spain);Portimão (Portugal);aereo;564.0;564.0;12.0;3.35255;8.64745;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Madrid (Spain);Silverstone (Great Britain);rodoviario;1306.0;1632.5;12.0;4.82059;7.17941;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Madrid (Spain);Silverstone (Great Britain);aereo;1306.0;1306.0;12.0;3.48745;8.51255;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Madrid (Spain);Spielberg (Austria);rodoviario;1649.0;2061.25;12.0;5.325;6.675;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Madrid (Spain);Spielberg (Austria);aereo;1649.0;1649.0;12.0;3.54982;8.45018;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Madrid (Spain);Spa-Francorchamps (Belgium);rodoviario;1334.0;1667.5;12.0;4.86176;7.13824;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Madrid (Spain);Spa-Francorchamps (Belgium);aereo;1334.0;1334.0;12.0;3.49255;8.50745;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Madrid (Spain);Budapest (Hungary);rodoviario;1983.0;2478.75;12.0;5.81618;6.18382;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Madrid (Spain);Budapest (Hungary);aereo;1983.0;1983.0;12.0;3.61055;8.38945;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Madrid (Spain);Monza (Italy);rodoviario;1192.0;1490.0;12.0;4.65294;7.34706;1;VIAVEL_SEGUNDO_HIPOTESES
+8;9;4;4;Madrid (Spain);Monza (Italy);aereo;1192.0;1192.0;12.0;3.46673;8.53327;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Monaco (Monaco);Portimão (Portugal);rodoviario;1534.0;1917.5;12.0;5.15588;6.84412;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Monaco (Monaco);Portimão (Portugal);aereo;1534.0;1534.0;12.0;3.52891;8.47109;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Monaco (Monaco);Silverstone (Great Britain);rodoviario;1119.0;1398.75;12.0;4.54559;7.45441;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Monaco (Monaco);Silverstone (Great Britain);aereo;1119.0;1119.0;12.0;3.45345;8.54655;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Monaco (Monaco);Spielberg (Austria);rodoviario;691.0;863.75;12.0;3.91618;8.08382;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Monaco (Monaco);Spielberg (Austria);aereo;691.0;691.0;12.0;3.37564;8.62436;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Monaco (Monaco);Spa-Francorchamps (Belgium);rodoviario;753.0;941.25;12.0;4.00735;7.99265;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Monaco (Monaco);Spa-Francorchamps (Belgium);aereo;753.0;753.0;12.0;3.38691;8.61309;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Monaco (Monaco);Budapest (Hungary);rodoviario;1013.0;1266.25;12.0;4.38971;7.61029;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Monaco (Monaco);Budapest (Hungary);aereo;1013.0;1013.0;12.0;3.43418;8.56582;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Monaco (Monaco);Monza (Italy);rodoviario;256.0;320.0;12.0;3.27647;8.72353;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Monaco (Monaco);Monza (Italy);aereo;256.0;256.0;12.0;3.29655;8.70345;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Portimão (Portugal);Monaco (Monaco);rodoviario;1534.0;1917.5;12.0;5.15588;6.84412;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Portimão (Portugal);Monaco (Monaco);aereo;1534.0;1534.0;12.0;3.52891;8.47109;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Portimão (Portugal);Silverstone (Great Britain);rodoviario;1755.0;2193.75;12.0;5.48088;6.51912;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Portimão (Portugal);Silverstone (Great Britain);aereo;1755.0;1755.0;12.0;3.56909;8.43091;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Portimão (Portugal);Spielberg (Austria);rodoviario;2211.0;2763.75;12.0;6.15147;5.84853;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Portimão (Portugal);Spielberg (Austria);aereo;2211.0;2211.0;12.0;3.652;8.348;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Portimão (Portugal);Spa-Francorchamps (Belgium);rodoviario;1871.0;2338.75;12.0;5.65147;6.34853;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Portimão (Portugal);Spa-Francorchamps (Belgium);aereo;1871.0;1871.0;12.0;3.59018;8.40982;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Portimão (Portugal);Budapest (Hungary);rodoviario;2543.0;3178.75;12.0;6.63971;5.36029;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Portimão (Portugal);Budapest (Hungary);aereo;2543.0;2543.0;12.0;3.71236;8.28764;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Portimão (Portugal);Monza (Italy);rodoviario;1755.0;2193.75;12.0;5.48088;6.51912;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Portimão (Portugal);Monza (Italy);aereo;1755.0;1755.0;12.0;3.56909;8.43091;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Silverstone (Great Britain);Monaco (Monaco);rodoviario;1119.0;1398.75;12.0;4.54559;7.45441;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Silverstone (Great Britain);Monaco (Monaco);aereo;1119.0;1119.0;12.0;3.45345;8.54655;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Silverstone (Great Britain);Portimão (Portugal);rodoviario;1755.0;2193.75;12.0;5.48088;6.51912;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Silverstone (Great Britain);Portimão (Portugal);aereo;1755.0;1755.0;12.0;3.56909;8.43091;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Silverstone (Great Britain);Spielberg (Austria);rodoviario;1255.0;1568.75;12.0;4.74559;7.25441;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Silverstone (Great Britain);Spielberg (Austria);aereo;1255.0;1255.0;12.0;3.47818;8.52182;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Silverstone (Great Britain);Spa-Francorchamps (Belgium);rodoviario;519.0;648.75;12.0;3.66324;8.33676;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Silverstone (Great Britain);Spa-Francorchamps (Belgium);aereo;519.0;519.0;12.0;3.34436;8.65564;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Silverstone (Great Britain);Budapest (Hungary);rodoviario;1531.0;1913.75;12.0;5.15147;6.84853;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Silverstone (Great Britain);Budapest (Hungary);aereo;1531.0;1531.0;12.0;3.52836;8.47164;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Silverstone (Great Britain);Monza (Italy);rodoviario;1039.0;1298.75;12.0;4.42794;7.57206;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Silverstone (Great Britain);Monza (Italy);aereo;1039.0;1039.0;12.0;3.43891;8.56109;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Spielberg (Austria);Monaco (Monaco);rodoviario;691.0;863.75;12.0;3.91618;8.08382;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Spielberg (Austria);Monaco (Monaco);aereo;691.0;691.0;12.0;3.37564;8.62436;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Spielberg (Austria);Portimão (Portugal);rodoviario;2211.0;2763.75;12.0;6.15147;5.84853;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Spielberg (Austria);Portimão (Portugal);aereo;2211.0;2211.0;12.0;3.652;8.348;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Spielberg (Austria);Silverstone (Great Britain);rodoviario;1255.0;1568.75;12.0;4.74559;7.25441;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Spielberg (Austria);Silverstone (Great Britain);aereo;1255.0;1255.0;12.0;3.47818;8.52182;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Spielberg (Austria);Spa-Francorchamps (Belgium);rodoviario;736.0;920.0;12.0;3.98235;8.01765;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Spielberg (Austria);Spa-Francorchamps (Belgium);aereo;736.0;736.0;12.0;3.38382;8.61618;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Spielberg (Austria);Budapest (Hungary);rodoviario;340.0;425.0;12.0;3.4;8.6;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Spielberg (Austria);Budapest (Hungary);aereo;340.0;340.0;12.0;3.31182;8.68818;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Spielberg (Austria);Monza (Italy);rodoviario;457.0;571.25;12.0;3.57206;8.42794;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Spielberg (Austria);Monza (Italy);aereo;457.0;457.0;12.0;3.33309;8.66691;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Spa-Francorchamps (Belgium);Monaco (Monaco);rodoviario;753.0;941.25;12.0;4.00735;7.99265;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Spa-Francorchamps (Belgium);Monaco (Monaco);aereo;753.0;753.0;12.0;3.38691;8.61309;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Spa-Francorchamps (Belgium);Portimão (Portugal);rodoviario;1871.0;2338.75;12.0;5.65147;6.34853;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Spa-Francorchamps (Belgium);Portimão (Portugal);aereo;1871.0;1871.0;12.0;3.59018;8.40982;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Spa-Francorchamps (Belgium);Silverstone (Great Britain);rodoviario;519.0;648.75;12.0;3.66324;8.33676;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Spa-Francorchamps (Belgium);Silverstone (Great Britain);aereo;519.0;519.0;12.0;3.34436;8.65564;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Spa-Francorchamps (Belgium);Spielberg (Austria);rodoviario;736.0;920.0;12.0;3.98235;8.01765;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Spa-Francorchamps (Belgium);Spielberg (Austria);aereo;736.0;736.0;12.0;3.38382;8.61618;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Spa-Francorchamps (Belgium);Budapest (Hungary);rodoviario;1017.0;1271.25;12.0;4.39559;7.60441;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Spa-Francorchamps (Belgium);Budapest (Hungary);aereo;1017.0;1017.0;12.0;3.43491;8.56509;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Spa-Francorchamps (Belgium);Monza (Italy);rodoviario;590.0;737.5;12.0;3.76765;8.23235;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Spa-Francorchamps (Belgium);Monza (Italy);aereo;590.0;590.0;12.0;3.35727;8.64273;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Budapest (Hungary);Monaco (Monaco);rodoviario;1013.0;1266.25;12.0;4.38971;7.61029;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Budapest (Hungary);Monaco (Monaco);aereo;1013.0;1013.0;12.0;3.43418;8.56582;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Budapest (Hungary);Portimão (Portugal);rodoviario;2543.0;3178.75;12.0;6.63971;5.36029;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Budapest (Hungary);Portimão (Portugal);aereo;2543.0;2543.0;12.0;3.71236;8.28764;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Budapest (Hungary);Silverstone (Great Britain);rodoviario;1531.0;1913.75;12.0;5.15147;6.84853;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Budapest (Hungary);Silverstone (Great Britain);aereo;1531.0;1531.0;12.0;3.52836;8.47164;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Budapest (Hungary);Spielberg (Austria);rodoviario;340.0;425.0;12.0;3.4;8.6;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Budapest (Hungary);Spielberg (Austria);aereo;340.0;340.0;12.0;3.31182;8.68818;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Budapest (Hungary);Spa-Francorchamps (Belgium);rodoviario;1017.0;1271.25;12.0;4.39559;7.60441;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Budapest (Hungary);Spa-Francorchamps (Belgium);aereo;1017.0;1017.0;12.0;3.43491;8.56509;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Budapest (Hungary);Monza (Italy);rodoviario;792.0;990.0;12.0;4.06471;7.93529;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Budapest (Hungary);Monza (Italy);aereo;792.0;792.0;12.0;3.394;8.606;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Monza (Italy);Monaco (Monaco);rodoviario;256.0;320.0;12.0;3.27647;8.72353;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Monza (Italy);Monaco (Monaco);aereo;256.0;256.0;12.0;3.29655;8.70345;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Monza (Italy);Portimão (Portugal);rodoviario;1755.0;2193.75;12.0;5.48088;6.51912;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Monza (Italy);Portimão (Portugal);aereo;1755.0;1755.0;12.0;3.56909;8.43091;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Monza (Italy);Silverstone (Great Britain);rodoviario;1039.0;1298.75;12.0;4.42794;7.57206;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Monza (Italy);Silverstone (Great Britain);aereo;1039.0;1039.0;12.0;3.43891;8.56109;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Monza (Italy);Spielberg (Austria);rodoviario;457.0;571.25;12.0;3.57206;8.42794;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Monza (Italy);Spielberg (Austria);aereo;457.0;457.0;12.0;3.33309;8.66691;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Monza (Italy);Spa-Francorchamps (Belgium);rodoviario;590.0;737.5;12.0;3.76765;8.23235;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Monza (Italy);Spa-Francorchamps (Belgium);aereo;590.0;590.0;12.0;3.35727;8.64273;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Monza (Italy);Budapest (Hungary);rodoviario;792.0;990.0;12.0;4.06471;7.93529;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Monza (Italy);Budapest (Hungary);aereo;792.0;792.0;12.0;3.394;8.606;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Madrid (Spain);Monaco (Monaco);rodoviario;980.0;1225.0;12.0;4.34118;7.65882;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Madrid (Spain);Monaco (Monaco);aereo;980.0;980.0;12.0;3.42818;8.57182;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Madrid (Spain);Portimão (Portugal);rodoviario;564.0;705.0;12.0;3.72941;8.27059;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Madrid (Spain);Portimão (Portugal);aereo;564.0;564.0;12.0;3.35255;8.64745;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Madrid (Spain);Silverstone (Great Britain);rodoviario;1306.0;1632.5;12.0;4.82059;7.17941;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Madrid (Spain);Silverstone (Great Britain);aereo;1306.0;1306.0;12.0;3.48745;8.51255;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Madrid (Spain);Spielberg (Austria);rodoviario;1649.0;2061.25;12.0;5.325;6.675;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Madrid (Spain);Spielberg (Austria);aereo;1649.0;1649.0;12.0;3.54982;8.45018;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Madrid (Spain);Spa-Francorchamps (Belgium);rodoviario;1334.0;1667.5;12.0;4.86176;7.13824;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Madrid (Spain);Spa-Francorchamps (Belgium);aereo;1334.0;1334.0;12.0;3.49255;8.50745;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Madrid (Spain);Budapest (Hungary);rodoviario;1983.0;2478.75;12.0;5.81618;6.18382;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Madrid (Spain);Budapest (Hungary);aereo;1983.0;1983.0;12.0;3.61055;8.38945;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Madrid (Spain);Monza (Italy);rodoviario;1192.0;1490.0;12.0;4.65294;7.34706;1;VIAVEL_SEGUNDO_HIPOTESES
+9;10;4;4;Madrid (Spain);Monza (Italy);aereo;1192.0;1192.0;12.0;3.46673;8.53327;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Monaco (Monaco);Portimão (Portugal);rodoviario;1534.0;1917.5;5.0;5.15588;-0.15588;0;PRAZO_INSUFICIENTE
+10;11;4;4;Monaco (Monaco);Portimão (Portugal);aereo;1534.0;1534.0;5.0;3.52891;1.47109;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Monaco (Monaco);Silverstone (Great Britain);rodoviario;1119.0;1398.75;5.0;4.54559;0.45441;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Monaco (Monaco);Silverstone (Great Britain);aereo;1119.0;1119.0;5.0;3.45345;1.54655;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Monaco (Monaco);Spielberg (Austria);rodoviario;691.0;863.75;5.0;3.91618;1.08382;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Monaco (Monaco);Spielberg (Austria);aereo;691.0;691.0;5.0;3.37564;1.62436;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Monaco (Monaco);Spa-Francorchamps (Belgium);rodoviario;753.0;941.25;5.0;4.00735;0.99265;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Monaco (Monaco);Spa-Francorchamps (Belgium);aereo;753.0;753.0;5.0;3.38691;1.61309;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Monaco (Monaco);Budapest (Hungary);rodoviario;1013.0;1266.25;5.0;4.38971;0.61029;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Monaco (Monaco);Budapest (Hungary);aereo;1013.0;1013.0;5.0;3.43418;1.56582;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Monaco (Monaco);Monza (Italy);rodoviario;256.0;320.0;5.0;3.27647;1.72353;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Monaco (Monaco);Monza (Italy);aereo;256.0;256.0;5.0;3.29655;1.70345;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Portimão (Portugal);Monaco (Monaco);rodoviario;1534.0;1917.5;5.0;5.15588;-0.15588;0;PRAZO_INSUFICIENTE
+10;11;4;4;Portimão (Portugal);Monaco (Monaco);aereo;1534.0;1534.0;5.0;3.52891;1.47109;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Portimão (Portugal);Silverstone (Great Britain);rodoviario;1755.0;2193.75;5.0;5.48088;-0.48088;0;PRAZO_INSUFICIENTE
+10;11;4;4;Portimão (Portugal);Silverstone (Great Britain);aereo;1755.0;1755.0;5.0;3.56909;1.43091;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Portimão (Portugal);Spielberg (Austria);rodoviario;2211.0;2763.75;5.0;6.15147;-1.15147;0;PRAZO_INSUFICIENTE
+10;11;4;4;Portimão (Portugal);Spielberg (Austria);aereo;2211.0;2211.0;5.0;3.652;1.348;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Portimão (Portugal);Spa-Francorchamps (Belgium);rodoviario;1871.0;2338.75;5.0;5.65147;-0.65147;0;PRAZO_INSUFICIENTE
+10;11;4;4;Portimão (Portugal);Spa-Francorchamps (Belgium);aereo;1871.0;1871.0;5.0;3.59018;1.40982;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Portimão (Portugal);Budapest (Hungary);rodoviario;2543.0;3178.75;5.0;6.63971;-1.63971;0;PRAZO_INSUFICIENTE
+10;11;4;4;Portimão (Portugal);Budapest (Hungary);aereo;2543.0;2543.0;5.0;3.71236;1.28764;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Portimão (Portugal);Monza (Italy);rodoviario;1755.0;2193.75;5.0;5.48088;-0.48088;0;PRAZO_INSUFICIENTE
+10;11;4;4;Portimão (Portugal);Monza (Italy);aereo;1755.0;1755.0;5.0;3.56909;1.43091;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Silverstone (Great Britain);Monaco (Monaco);rodoviario;1119.0;1398.75;5.0;4.54559;0.45441;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Silverstone (Great Britain);Monaco (Monaco);aereo;1119.0;1119.0;5.0;3.45345;1.54655;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Silverstone (Great Britain);Portimão (Portugal);rodoviario;1755.0;2193.75;5.0;5.48088;-0.48088;0;PRAZO_INSUFICIENTE
+10;11;4;4;Silverstone (Great Britain);Portimão (Portugal);aereo;1755.0;1755.0;5.0;3.56909;1.43091;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Silverstone (Great Britain);Spielberg (Austria);rodoviario;1255.0;1568.75;5.0;4.74559;0.25441;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Silverstone (Great Britain);Spielberg (Austria);aereo;1255.0;1255.0;5.0;3.47818;1.52182;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Silverstone (Great Britain);Spa-Francorchamps (Belgium);rodoviario;519.0;648.75;5.0;3.66324;1.33676;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Silverstone (Great Britain);Spa-Francorchamps (Belgium);aereo;519.0;519.0;5.0;3.34436;1.65564;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Silverstone (Great Britain);Budapest (Hungary);rodoviario;1531.0;1913.75;5.0;5.15147;-0.15147;0;PRAZO_INSUFICIENTE
+10;11;4;4;Silverstone (Great Britain);Budapest (Hungary);aereo;1531.0;1531.0;5.0;3.52836;1.47164;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Silverstone (Great Britain);Monza (Italy);rodoviario;1039.0;1298.75;5.0;4.42794;0.57206;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Silverstone (Great Britain);Monza (Italy);aereo;1039.0;1039.0;5.0;3.43891;1.56109;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Spielberg (Austria);Monaco (Monaco);rodoviario;691.0;863.75;5.0;3.91618;1.08382;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Spielberg (Austria);Monaco (Monaco);aereo;691.0;691.0;5.0;3.37564;1.62436;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Spielberg (Austria);Portimão (Portugal);rodoviario;2211.0;2763.75;5.0;6.15147;-1.15147;0;PRAZO_INSUFICIENTE
+10;11;4;4;Spielberg (Austria);Portimão (Portugal);aereo;2211.0;2211.0;5.0;3.652;1.348;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Spielberg (Austria);Silverstone (Great Britain);rodoviario;1255.0;1568.75;5.0;4.74559;0.25441;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Spielberg (Austria);Silverstone (Great Britain);aereo;1255.0;1255.0;5.0;3.47818;1.52182;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Spielberg (Austria);Spa-Francorchamps (Belgium);rodoviario;736.0;920.0;5.0;3.98235;1.01765;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Spielberg (Austria);Spa-Francorchamps (Belgium);aereo;736.0;736.0;5.0;3.38382;1.61618;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Spielberg (Austria);Budapest (Hungary);rodoviario;340.0;425.0;5.0;3.4;1.6;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Spielberg (Austria);Budapest (Hungary);aereo;340.0;340.0;5.0;3.31182;1.68818;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Spielberg (Austria);Monza (Italy);rodoviario;457.0;571.25;5.0;3.57206;1.42794;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Spielberg (Austria);Monza (Italy);aereo;457.0;457.0;5.0;3.33309;1.66691;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Spa-Francorchamps (Belgium);Monaco (Monaco);rodoviario;753.0;941.25;5.0;4.00735;0.99265;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Spa-Francorchamps (Belgium);Monaco (Monaco);aereo;753.0;753.0;5.0;3.38691;1.61309;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Spa-Francorchamps (Belgium);Portimão (Portugal);rodoviario;1871.0;2338.75;5.0;5.65147;-0.65147;0;PRAZO_INSUFICIENTE
+10;11;4;4;Spa-Francorchamps (Belgium);Portimão (Portugal);aereo;1871.0;1871.0;5.0;3.59018;1.40982;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Spa-Francorchamps (Belgium);Silverstone (Great Britain);rodoviario;519.0;648.75;5.0;3.66324;1.33676;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Spa-Francorchamps (Belgium);Silverstone (Great Britain);aereo;519.0;519.0;5.0;3.34436;1.65564;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Spa-Francorchamps (Belgium);Spielberg (Austria);rodoviario;736.0;920.0;5.0;3.98235;1.01765;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Spa-Francorchamps (Belgium);Spielberg (Austria);aereo;736.0;736.0;5.0;3.38382;1.61618;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Spa-Francorchamps (Belgium);Budapest (Hungary);rodoviario;1017.0;1271.25;5.0;4.39559;0.60441;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Spa-Francorchamps (Belgium);Budapest (Hungary);aereo;1017.0;1017.0;5.0;3.43491;1.56509;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Spa-Francorchamps (Belgium);Monza (Italy);rodoviario;590.0;737.5;5.0;3.76765;1.23235;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Spa-Francorchamps (Belgium);Monza (Italy);aereo;590.0;590.0;5.0;3.35727;1.64273;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Budapest (Hungary);Monaco (Monaco);rodoviario;1013.0;1266.25;5.0;4.38971;0.61029;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Budapest (Hungary);Monaco (Monaco);aereo;1013.0;1013.0;5.0;3.43418;1.56582;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Budapest (Hungary);Portimão (Portugal);rodoviario;2543.0;3178.75;5.0;6.63971;-1.63971;0;PRAZO_INSUFICIENTE
+10;11;4;4;Budapest (Hungary);Portimão (Portugal);aereo;2543.0;2543.0;5.0;3.71236;1.28764;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Budapest (Hungary);Silverstone (Great Britain);rodoviario;1531.0;1913.75;5.0;5.15147;-0.15147;0;PRAZO_INSUFICIENTE
+10;11;4;4;Budapest (Hungary);Silverstone (Great Britain);aereo;1531.0;1531.0;5.0;3.52836;1.47164;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Budapest (Hungary);Spielberg (Austria);rodoviario;340.0;425.0;5.0;3.4;1.6;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Budapest (Hungary);Spielberg (Austria);aereo;340.0;340.0;5.0;3.31182;1.68818;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Budapest (Hungary);Spa-Francorchamps (Belgium);rodoviario;1017.0;1271.25;5.0;4.39559;0.60441;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Budapest (Hungary);Spa-Francorchamps (Belgium);aereo;1017.0;1017.0;5.0;3.43491;1.56509;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Budapest (Hungary);Monza (Italy);rodoviario;792.0;990.0;5.0;4.06471;0.93529;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Budapest (Hungary);Monza (Italy);aereo;792.0;792.0;5.0;3.394;1.606;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Monza (Italy);Monaco (Monaco);rodoviario;256.0;320.0;5.0;3.27647;1.72353;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Monza (Italy);Monaco (Monaco);aereo;256.0;256.0;5.0;3.29655;1.70345;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Monza (Italy);Portimão (Portugal);rodoviario;1755.0;2193.75;5.0;5.48088;-0.48088;0;PRAZO_INSUFICIENTE
+10;11;4;4;Monza (Italy);Portimão (Portugal);aereo;1755.0;1755.0;5.0;3.56909;1.43091;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Monza (Italy);Silverstone (Great Britain);rodoviario;1039.0;1298.75;5.0;4.42794;0.57206;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Monza (Italy);Silverstone (Great Britain);aereo;1039.0;1039.0;5.0;3.43891;1.56109;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Monza (Italy);Spielberg (Austria);rodoviario;457.0;571.25;5.0;3.57206;1.42794;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Monza (Italy);Spielberg (Austria);aereo;457.0;457.0;5.0;3.33309;1.66691;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Monza (Italy);Spa-Francorchamps (Belgium);rodoviario;590.0;737.5;5.0;3.76765;1.23235;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Monza (Italy);Spa-Francorchamps (Belgium);aereo;590.0;590.0;5.0;3.35727;1.64273;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Monza (Italy);Budapest (Hungary);rodoviario;792.0;990.0;5.0;4.06471;0.93529;1;VIAVEL_SEGUNDO_HIPOTESES
+10;11;4;4;Monza (Italy);Budapest (Hungary);aereo;792.0;792.0;5.0;3.394;1.606;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Monaco (Monaco);Portimão (Portugal);rodoviario;1534.0;1917.5;12.0;5.15588;6.84412;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Monaco (Monaco);Portimão (Portugal);aereo;1534.0;1534.0;12.0;3.52891;8.47109;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Monaco (Monaco);Silverstone (Great Britain);rodoviario;1119.0;1398.75;12.0;4.54559;7.45441;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Monaco (Monaco);Silverstone (Great Britain);aereo;1119.0;1119.0;12.0;3.45345;8.54655;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Monaco (Monaco);Spielberg (Austria);rodoviario;691.0;863.75;12.0;3.91618;8.08382;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Monaco (Monaco);Spielberg (Austria);aereo;691.0;691.0;12.0;3.37564;8.62436;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Monaco (Monaco);Spa-Francorchamps (Belgium);rodoviario;753.0;941.25;12.0;4.00735;7.99265;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Monaco (Monaco);Spa-Francorchamps (Belgium);aereo;753.0;753.0;12.0;3.38691;8.61309;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Monaco (Monaco);Budapest (Hungary);rodoviario;1013.0;1266.25;12.0;4.38971;7.61029;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Monaco (Monaco);Budapest (Hungary);aereo;1013.0;1013.0;12.0;3.43418;8.56582;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Monaco (Monaco);Monza (Italy);rodoviario;256.0;320.0;12.0;3.27647;8.72353;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Monaco (Monaco);Monza (Italy);aereo;256.0;256.0;12.0;3.29655;8.70345;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Portimão (Portugal);Monaco (Monaco);rodoviario;1534.0;1917.5;12.0;5.15588;6.84412;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Portimão (Portugal);Monaco (Monaco);aereo;1534.0;1534.0;12.0;3.52891;8.47109;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Portimão (Portugal);Silverstone (Great Britain);rodoviario;1755.0;2193.75;12.0;5.48088;6.51912;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Portimão (Portugal);Silverstone (Great Britain);aereo;1755.0;1755.0;12.0;3.56909;8.43091;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Portimão (Portugal);Spielberg (Austria);rodoviario;2211.0;2763.75;12.0;6.15147;5.84853;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Portimão (Portugal);Spielberg (Austria);aereo;2211.0;2211.0;12.0;3.652;8.348;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Portimão (Portugal);Spa-Francorchamps (Belgium);rodoviario;1871.0;2338.75;12.0;5.65147;6.34853;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Portimão (Portugal);Spa-Francorchamps (Belgium);aereo;1871.0;1871.0;12.0;3.59018;8.40982;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Portimão (Portugal);Budapest (Hungary);rodoviario;2543.0;3178.75;12.0;6.63971;5.36029;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Portimão (Portugal);Budapest (Hungary);aereo;2543.0;2543.0;12.0;3.71236;8.28764;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Portimão (Portugal);Monza (Italy);rodoviario;1755.0;2193.75;12.0;5.48088;6.51912;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Portimão (Portugal);Monza (Italy);aereo;1755.0;1755.0;12.0;3.56909;8.43091;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Silverstone (Great Britain);Monaco (Monaco);rodoviario;1119.0;1398.75;12.0;4.54559;7.45441;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Silverstone (Great Britain);Monaco (Monaco);aereo;1119.0;1119.0;12.0;3.45345;8.54655;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Silverstone (Great Britain);Portimão (Portugal);rodoviario;1755.0;2193.75;12.0;5.48088;6.51912;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Silverstone (Great Britain);Portimão (Portugal);aereo;1755.0;1755.0;12.0;3.56909;8.43091;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Silverstone (Great Britain);Spielberg (Austria);rodoviario;1255.0;1568.75;12.0;4.74559;7.25441;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Silverstone (Great Britain);Spielberg (Austria);aereo;1255.0;1255.0;12.0;3.47818;8.52182;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Silverstone (Great Britain);Spa-Francorchamps (Belgium);rodoviario;519.0;648.75;12.0;3.66324;8.33676;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Silverstone (Great Britain);Spa-Francorchamps (Belgium);aereo;519.0;519.0;12.0;3.34436;8.65564;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Silverstone (Great Britain);Budapest (Hungary);rodoviario;1531.0;1913.75;12.0;5.15147;6.84853;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Silverstone (Great Britain);Budapest (Hungary);aereo;1531.0;1531.0;12.0;3.52836;8.47164;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Silverstone (Great Britain);Monza (Italy);rodoviario;1039.0;1298.75;12.0;4.42794;7.57206;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Silverstone (Great Britain);Monza (Italy);aereo;1039.0;1039.0;12.0;3.43891;8.56109;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Spielberg (Austria);Monaco (Monaco);rodoviario;691.0;863.75;12.0;3.91618;8.08382;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Spielberg (Austria);Monaco (Monaco);aereo;691.0;691.0;12.0;3.37564;8.62436;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Spielberg (Austria);Portimão (Portugal);rodoviario;2211.0;2763.75;12.0;6.15147;5.84853;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Spielberg (Austria);Portimão (Portugal);aereo;2211.0;2211.0;12.0;3.652;8.348;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Spielberg (Austria);Silverstone (Great Britain);rodoviario;1255.0;1568.75;12.0;4.74559;7.25441;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Spielberg (Austria);Silverstone (Great Britain);aereo;1255.0;1255.0;12.0;3.47818;8.52182;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Spielberg (Austria);Spa-Francorchamps (Belgium);rodoviario;736.0;920.0;12.0;3.98235;8.01765;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Spielberg (Austria);Spa-Francorchamps (Belgium);aereo;736.0;736.0;12.0;3.38382;8.61618;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Spielberg (Austria);Budapest (Hungary);rodoviario;340.0;425.0;12.0;3.4;8.6;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Spielberg (Austria);Budapest (Hungary);aereo;340.0;340.0;12.0;3.31182;8.68818;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Spielberg (Austria);Monza (Italy);rodoviario;457.0;571.25;12.0;3.57206;8.42794;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Spielberg (Austria);Monza (Italy);aereo;457.0;457.0;12.0;3.33309;8.66691;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Spa-Francorchamps (Belgium);Monaco (Monaco);rodoviario;753.0;941.25;12.0;4.00735;7.99265;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Spa-Francorchamps (Belgium);Monaco (Monaco);aereo;753.0;753.0;12.0;3.38691;8.61309;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Spa-Francorchamps (Belgium);Portimão (Portugal);rodoviario;1871.0;2338.75;12.0;5.65147;6.34853;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Spa-Francorchamps (Belgium);Portimão (Portugal);aereo;1871.0;1871.0;12.0;3.59018;8.40982;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Spa-Francorchamps (Belgium);Silverstone (Great Britain);rodoviario;519.0;648.75;12.0;3.66324;8.33676;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Spa-Francorchamps (Belgium);Silverstone (Great Britain);aereo;519.0;519.0;12.0;3.34436;8.65564;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Spa-Francorchamps (Belgium);Spielberg (Austria);rodoviario;736.0;920.0;12.0;3.98235;8.01765;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Spa-Francorchamps (Belgium);Spielberg (Austria);aereo;736.0;736.0;12.0;3.38382;8.61618;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Spa-Francorchamps (Belgium);Budapest (Hungary);rodoviario;1017.0;1271.25;12.0;4.39559;7.60441;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Spa-Francorchamps (Belgium);Budapest (Hungary);aereo;1017.0;1017.0;12.0;3.43491;8.56509;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Spa-Francorchamps (Belgium);Monza (Italy);rodoviario;590.0;737.5;12.0;3.76765;8.23235;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Spa-Francorchamps (Belgium);Monza (Italy);aereo;590.0;590.0;12.0;3.35727;8.64273;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Budapest (Hungary);Monaco (Monaco);rodoviario;1013.0;1266.25;12.0;4.38971;7.61029;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Budapest (Hungary);Monaco (Monaco);aereo;1013.0;1013.0;12.0;3.43418;8.56582;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Budapest (Hungary);Portimão (Portugal);rodoviario;2543.0;3178.75;12.0;6.63971;5.36029;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Budapest (Hungary);Portimão (Portugal);aereo;2543.0;2543.0;12.0;3.71236;8.28764;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Budapest (Hungary);Silverstone (Great Britain);rodoviario;1531.0;1913.75;12.0;5.15147;6.84853;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Budapest (Hungary);Silverstone (Great Britain);aereo;1531.0;1531.0;12.0;3.52836;8.47164;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Budapest (Hungary);Spielberg (Austria);rodoviario;340.0;425.0;12.0;3.4;8.6;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Budapest (Hungary);Spielberg (Austria);aereo;340.0;340.0;12.0;3.31182;8.68818;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Budapest (Hungary);Spa-Francorchamps (Belgium);rodoviario;1017.0;1271.25;12.0;4.39559;7.60441;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Budapest (Hungary);Spa-Francorchamps (Belgium);aereo;1017.0;1017.0;12.0;3.43491;8.56509;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Budapest (Hungary);Monza (Italy);rodoviario;792.0;990.0;12.0;4.06471;7.93529;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Budapest (Hungary);Monza (Italy);aereo;792.0;792.0;12.0;3.394;8.606;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Monza (Italy);Monaco (Monaco);rodoviario;256.0;320.0;12.0;3.27647;8.72353;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Monza (Italy);Monaco (Monaco);aereo;256.0;256.0;12.0;3.29655;8.70345;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Monza (Italy);Portimão (Portugal);rodoviario;1755.0;2193.75;12.0;5.48088;6.51912;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Monza (Italy);Portimão (Portugal);aereo;1755.0;1755.0;12.0;3.56909;8.43091;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Monza (Italy);Silverstone (Great Britain);rodoviario;1039.0;1298.75;12.0;4.42794;7.57206;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Monza (Italy);Silverstone (Great Britain);aereo;1039.0;1039.0;12.0;3.43891;8.56109;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Monza (Italy);Spielberg (Austria);rodoviario;457.0;571.25;12.0;3.57206;8.42794;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Monza (Italy);Spielberg (Austria);aereo;457.0;457.0;12.0;3.33309;8.66691;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Monza (Italy);Spa-Francorchamps (Belgium);rodoviario;590.0;737.5;12.0;3.76765;8.23235;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Monza (Italy);Spa-Francorchamps (Belgium);aereo;590.0;590.0;12.0;3.35727;8.64273;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Monza (Italy);Budapest (Hungary);rodoviario;792.0;990.0;12.0;4.06471;7.93529;1;VIAVEL_SEGUNDO_HIPOTESES
+11;12;4;4;Monza (Italy);Budapest (Hungary);aereo;792.0;792.0;12.0;3.394;8.606;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Monaco (Monaco);Portimão (Portugal);rodoviario;1534.0;1917.5;5.0;5.15588;-0.15588;0;PRAZO_INSUFICIENTE
+12;13;4;4;Monaco (Monaco);Portimão (Portugal);aereo;1534.0;1534.0;5.0;3.52891;1.47109;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Monaco (Monaco);Silverstone (Great Britain);rodoviario;1119.0;1398.75;5.0;4.54559;0.45441;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Monaco (Monaco);Silverstone (Great Britain);aereo;1119.0;1119.0;5.0;3.45345;1.54655;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Monaco (Monaco);Spielberg (Austria);rodoviario;691.0;863.75;5.0;3.91618;1.08382;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Monaco (Monaco);Spielberg (Austria);aereo;691.0;691.0;5.0;3.37564;1.62436;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Monaco (Monaco);Spa-Francorchamps (Belgium);rodoviario;753.0;941.25;5.0;4.00735;0.99265;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Monaco (Monaco);Spa-Francorchamps (Belgium);aereo;753.0;753.0;5.0;3.38691;1.61309;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Monaco (Monaco);Budapest (Hungary);rodoviario;1013.0;1266.25;5.0;4.38971;0.61029;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Monaco (Monaco);Budapest (Hungary);aereo;1013.0;1013.0;5.0;3.43418;1.56582;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Monaco (Monaco);Monza (Italy);rodoviario;256.0;320.0;5.0;3.27647;1.72353;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Monaco (Monaco);Monza (Italy);aereo;256.0;256.0;5.0;3.29655;1.70345;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Portimão (Portugal);Monaco (Monaco);rodoviario;1534.0;1917.5;5.0;5.15588;-0.15588;0;PRAZO_INSUFICIENTE
+12;13;4;4;Portimão (Portugal);Monaco (Monaco);aereo;1534.0;1534.0;5.0;3.52891;1.47109;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Portimão (Portugal);Silverstone (Great Britain);rodoviario;1755.0;2193.75;5.0;5.48088;-0.48088;0;PRAZO_INSUFICIENTE
+12;13;4;4;Portimão (Portugal);Silverstone (Great Britain);aereo;1755.0;1755.0;5.0;3.56909;1.43091;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Portimão (Portugal);Spielberg (Austria);rodoviario;2211.0;2763.75;5.0;6.15147;-1.15147;0;PRAZO_INSUFICIENTE
+12;13;4;4;Portimão (Portugal);Spielberg (Austria);aereo;2211.0;2211.0;5.0;3.652;1.348;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Portimão (Portugal);Spa-Francorchamps (Belgium);rodoviario;1871.0;2338.75;5.0;5.65147;-0.65147;0;PRAZO_INSUFICIENTE
+12;13;4;4;Portimão (Portugal);Spa-Francorchamps (Belgium);aereo;1871.0;1871.0;5.0;3.59018;1.40982;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Portimão (Portugal);Budapest (Hungary);rodoviario;2543.0;3178.75;5.0;6.63971;-1.63971;0;PRAZO_INSUFICIENTE
+12;13;4;4;Portimão (Portugal);Budapest (Hungary);aereo;2543.0;2543.0;5.0;3.71236;1.28764;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Portimão (Portugal);Monza (Italy);rodoviario;1755.0;2193.75;5.0;5.48088;-0.48088;0;PRAZO_INSUFICIENTE
+12;13;4;4;Portimão (Portugal);Monza (Italy);aereo;1755.0;1755.0;5.0;3.56909;1.43091;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Silverstone (Great Britain);Monaco (Monaco);rodoviario;1119.0;1398.75;5.0;4.54559;0.45441;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Silverstone (Great Britain);Monaco (Monaco);aereo;1119.0;1119.0;5.0;3.45345;1.54655;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Silverstone (Great Britain);Portimão (Portugal);rodoviario;1755.0;2193.75;5.0;5.48088;-0.48088;0;PRAZO_INSUFICIENTE
+12;13;4;4;Silverstone (Great Britain);Portimão (Portugal);aereo;1755.0;1755.0;5.0;3.56909;1.43091;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Silverstone (Great Britain);Spielberg (Austria);rodoviario;1255.0;1568.75;5.0;4.74559;0.25441;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Silverstone (Great Britain);Spielberg (Austria);aereo;1255.0;1255.0;5.0;3.47818;1.52182;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Silverstone (Great Britain);Spa-Francorchamps (Belgium);rodoviario;519.0;648.75;5.0;3.66324;1.33676;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Silverstone (Great Britain);Spa-Francorchamps (Belgium);aereo;519.0;519.0;5.0;3.34436;1.65564;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Silverstone (Great Britain);Budapest (Hungary);rodoviario;1531.0;1913.75;5.0;5.15147;-0.15147;0;PRAZO_INSUFICIENTE
+12;13;4;4;Silverstone (Great Britain);Budapest (Hungary);aereo;1531.0;1531.0;5.0;3.52836;1.47164;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Silverstone (Great Britain);Monza (Italy);rodoviario;1039.0;1298.75;5.0;4.42794;0.57206;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Silverstone (Great Britain);Monza (Italy);aereo;1039.0;1039.0;5.0;3.43891;1.56109;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Spielberg (Austria);Monaco (Monaco);rodoviario;691.0;863.75;5.0;3.91618;1.08382;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Spielberg (Austria);Monaco (Monaco);aereo;691.0;691.0;5.0;3.37564;1.62436;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Spielberg (Austria);Portimão (Portugal);rodoviario;2211.0;2763.75;5.0;6.15147;-1.15147;0;PRAZO_INSUFICIENTE
+12;13;4;4;Spielberg (Austria);Portimão (Portugal);aereo;2211.0;2211.0;5.0;3.652;1.348;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Spielberg (Austria);Silverstone (Great Britain);rodoviario;1255.0;1568.75;5.0;4.74559;0.25441;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Spielberg (Austria);Silverstone (Great Britain);aereo;1255.0;1255.0;5.0;3.47818;1.52182;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Spielberg (Austria);Spa-Francorchamps (Belgium);rodoviario;736.0;920.0;5.0;3.98235;1.01765;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Spielberg (Austria);Spa-Francorchamps (Belgium);aereo;736.0;736.0;5.0;3.38382;1.61618;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Spielberg (Austria);Budapest (Hungary);rodoviario;340.0;425.0;5.0;3.4;1.6;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Spielberg (Austria);Budapest (Hungary);aereo;340.0;340.0;5.0;3.31182;1.68818;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Spielberg (Austria);Monza (Italy);rodoviario;457.0;571.25;5.0;3.57206;1.42794;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Spielberg (Austria);Monza (Italy);aereo;457.0;457.0;5.0;3.33309;1.66691;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Spa-Francorchamps (Belgium);Monaco (Monaco);rodoviario;753.0;941.25;5.0;4.00735;0.99265;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Spa-Francorchamps (Belgium);Monaco (Monaco);aereo;753.0;753.0;5.0;3.38691;1.61309;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Spa-Francorchamps (Belgium);Portimão (Portugal);rodoviario;1871.0;2338.75;5.0;5.65147;-0.65147;0;PRAZO_INSUFICIENTE
+12;13;4;4;Spa-Francorchamps (Belgium);Portimão (Portugal);aereo;1871.0;1871.0;5.0;3.59018;1.40982;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Spa-Francorchamps (Belgium);Silverstone (Great Britain);rodoviario;519.0;648.75;5.0;3.66324;1.33676;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Spa-Francorchamps (Belgium);Silverstone (Great Britain);aereo;519.0;519.0;5.0;3.34436;1.65564;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Spa-Francorchamps (Belgium);Spielberg (Austria);rodoviario;736.0;920.0;5.0;3.98235;1.01765;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Spa-Francorchamps (Belgium);Spielberg (Austria);aereo;736.0;736.0;5.0;3.38382;1.61618;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Spa-Francorchamps (Belgium);Budapest (Hungary);rodoviario;1017.0;1271.25;5.0;4.39559;0.60441;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Spa-Francorchamps (Belgium);Budapest (Hungary);aereo;1017.0;1017.0;5.0;3.43491;1.56509;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Spa-Francorchamps (Belgium);Monza (Italy);rodoviario;590.0;737.5;5.0;3.76765;1.23235;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Spa-Francorchamps (Belgium);Monza (Italy);aereo;590.0;590.0;5.0;3.35727;1.64273;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Budapest (Hungary);Monaco (Monaco);rodoviario;1013.0;1266.25;5.0;4.38971;0.61029;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Budapest (Hungary);Monaco (Monaco);aereo;1013.0;1013.0;5.0;3.43418;1.56582;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Budapest (Hungary);Portimão (Portugal);rodoviario;2543.0;3178.75;5.0;6.63971;-1.63971;0;PRAZO_INSUFICIENTE
+12;13;4;4;Budapest (Hungary);Portimão (Portugal);aereo;2543.0;2543.0;5.0;3.71236;1.28764;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Budapest (Hungary);Silverstone (Great Britain);rodoviario;1531.0;1913.75;5.0;5.15147;-0.15147;0;PRAZO_INSUFICIENTE
+12;13;4;4;Budapest (Hungary);Silverstone (Great Britain);aereo;1531.0;1531.0;5.0;3.52836;1.47164;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Budapest (Hungary);Spielberg (Austria);rodoviario;340.0;425.0;5.0;3.4;1.6;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Budapest (Hungary);Spielberg (Austria);aereo;340.0;340.0;5.0;3.31182;1.68818;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Budapest (Hungary);Spa-Francorchamps (Belgium);rodoviario;1017.0;1271.25;5.0;4.39559;0.60441;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Budapest (Hungary);Spa-Francorchamps (Belgium);aereo;1017.0;1017.0;5.0;3.43491;1.56509;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Budapest (Hungary);Monza (Italy);rodoviario;792.0;990.0;5.0;4.06471;0.93529;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Budapest (Hungary);Monza (Italy);aereo;792.0;792.0;5.0;3.394;1.606;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Monza (Italy);Monaco (Monaco);rodoviario;256.0;320.0;5.0;3.27647;1.72353;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Monza (Italy);Monaco (Monaco);aereo;256.0;256.0;5.0;3.29655;1.70345;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Monza (Italy);Portimão (Portugal);rodoviario;1755.0;2193.75;5.0;5.48088;-0.48088;0;PRAZO_INSUFICIENTE
+12;13;4;4;Monza (Italy);Portimão (Portugal);aereo;1755.0;1755.0;5.0;3.56909;1.43091;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Monza (Italy);Silverstone (Great Britain);rodoviario;1039.0;1298.75;5.0;4.42794;0.57206;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Monza (Italy);Silverstone (Great Britain);aereo;1039.0;1039.0;5.0;3.43891;1.56109;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Monza (Italy);Spielberg (Austria);rodoviario;457.0;571.25;5.0;3.57206;1.42794;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Monza (Italy);Spielberg (Austria);aereo;457.0;457.0;5.0;3.33309;1.66691;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Monza (Italy);Spa-Francorchamps (Belgium);rodoviario;590.0;737.5;5.0;3.76765;1.23235;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Monza (Italy);Spa-Francorchamps (Belgium);aereo;590.0;590.0;5.0;3.35727;1.64273;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Monza (Italy);Budapest (Hungary);rodoviario;792.0;990.0;5.0;4.06471;0.93529;1;VIAVEL_SEGUNDO_HIPOTESES
+12;13;4;4;Monza (Italy);Budapest (Hungary);aereo;792.0;792.0;5.0;3.394;1.606;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Monaco (Monaco);Portimão (Portugal);rodoviario;1534.0;1917.5;33.0;5.15588;27.84412;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Monaco (Monaco);Portimão (Portugal);aereo;1534.0;1534.0;33.0;3.52891;29.47109;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Monaco (Monaco);Silverstone (Great Britain);rodoviario;1119.0;1398.75;33.0;4.54559;28.45441;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Monaco (Monaco);Silverstone (Great Britain);aereo;1119.0;1119.0;33.0;3.45345;29.54655;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Monaco (Monaco);Spielberg (Austria);rodoviario;691.0;863.75;33.0;3.91618;29.08382;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Monaco (Monaco);Spielberg (Austria);aereo;691.0;691.0;33.0;3.37564;29.62436;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Monaco (Monaco);Spa-Francorchamps (Belgium);rodoviario;753.0;941.25;33.0;4.00735;28.99265;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Monaco (Monaco);Spa-Francorchamps (Belgium);aereo;753.0;753.0;33.0;3.38691;29.61309;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Monaco (Monaco);Budapest (Hungary);rodoviario;1013.0;1266.25;33.0;4.38971;28.61029;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Monaco (Monaco);Budapest (Hungary);aereo;1013.0;1013.0;33.0;3.43418;29.56582;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Monaco (Monaco);Monza (Italy);rodoviario;256.0;320.0;33.0;3.27647;29.72353;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Monaco (Monaco);Monza (Italy);aereo;256.0;256.0;33.0;3.29655;29.70345;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Monaco (Monaco);Madrid (Spain);rodoviario;980.0;1225.0;33.0;4.34118;28.65882;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Monaco (Monaco);Madrid (Spain);aereo;980.0;980.0;33.0;3.42818;29.57182;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Portimão (Portugal);Monaco (Monaco);rodoviario;1534.0;1917.5;33.0;5.15588;27.84412;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Portimão (Portugal);Monaco (Monaco);aereo;1534.0;1534.0;33.0;3.52891;29.47109;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Portimão (Portugal);Silverstone (Great Britain);rodoviario;1755.0;2193.75;33.0;5.48088;27.51912;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Portimão (Portugal);Silverstone (Great Britain);aereo;1755.0;1755.0;33.0;3.56909;29.43091;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Portimão (Portugal);Spielberg (Austria);rodoviario;2211.0;2763.75;33.0;6.15147;26.84853;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Portimão (Portugal);Spielberg (Austria);aereo;2211.0;2211.0;33.0;3.652;29.348;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Portimão (Portugal);Spa-Francorchamps (Belgium);rodoviario;1871.0;2338.75;33.0;5.65147;27.34853;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Portimão (Portugal);Spa-Francorchamps (Belgium);aereo;1871.0;1871.0;33.0;3.59018;29.40982;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Portimão (Portugal);Budapest (Hungary);rodoviario;2543.0;3178.75;33.0;6.63971;26.36029;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Portimão (Portugal);Budapest (Hungary);aereo;2543.0;2543.0;33.0;3.71236;29.28764;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Portimão (Portugal);Monza (Italy);rodoviario;1755.0;2193.75;33.0;5.48088;27.51912;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Portimão (Portugal);Monza (Italy);aereo;1755.0;1755.0;33.0;3.56909;29.43091;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Portimão (Portugal);Madrid (Spain);rodoviario;564.0;705.0;33.0;3.72941;29.27059;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Portimão (Portugal);Madrid (Spain);aereo;564.0;564.0;33.0;3.35255;29.64745;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Silverstone (Great Britain);Monaco (Monaco);rodoviario;1119.0;1398.75;33.0;4.54559;28.45441;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Silverstone (Great Britain);Monaco (Monaco);aereo;1119.0;1119.0;33.0;3.45345;29.54655;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Silverstone (Great Britain);Portimão (Portugal);rodoviario;1755.0;2193.75;33.0;5.48088;27.51912;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Silverstone (Great Britain);Portimão (Portugal);aereo;1755.0;1755.0;33.0;3.56909;29.43091;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Silverstone (Great Britain);Spielberg (Austria);rodoviario;1255.0;1568.75;33.0;4.74559;28.25441;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Silverstone (Great Britain);Spielberg (Austria);aereo;1255.0;1255.0;33.0;3.47818;29.52182;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Silverstone (Great Britain);Spa-Francorchamps (Belgium);rodoviario;519.0;648.75;33.0;3.66324;29.33676;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Silverstone (Great Britain);Spa-Francorchamps (Belgium);aereo;519.0;519.0;33.0;3.34436;29.65564;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Silverstone (Great Britain);Budapest (Hungary);rodoviario;1531.0;1913.75;33.0;5.15147;27.84853;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Silverstone (Great Britain);Budapest (Hungary);aereo;1531.0;1531.0;33.0;3.52836;29.47164;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Silverstone (Great Britain);Monza (Italy);rodoviario;1039.0;1298.75;33.0;4.42794;28.57206;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Silverstone (Great Britain);Monza (Italy);aereo;1039.0;1039.0;33.0;3.43891;29.56109;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Silverstone (Great Britain);Madrid (Spain);rodoviario;1306.0;1632.5;33.0;4.82059;28.17941;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Silverstone (Great Britain);Madrid (Spain);aereo;1306.0;1306.0;33.0;3.48745;29.51255;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Spielberg (Austria);Monaco (Monaco);rodoviario;691.0;863.75;33.0;3.91618;29.08382;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Spielberg (Austria);Monaco (Monaco);aereo;691.0;691.0;33.0;3.37564;29.62436;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Spielberg (Austria);Portimão (Portugal);rodoviario;2211.0;2763.75;33.0;6.15147;26.84853;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Spielberg (Austria);Portimão (Portugal);aereo;2211.0;2211.0;33.0;3.652;29.348;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Spielberg (Austria);Silverstone (Great Britain);rodoviario;1255.0;1568.75;33.0;4.74559;28.25441;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Spielberg (Austria);Silverstone (Great Britain);aereo;1255.0;1255.0;33.0;3.47818;29.52182;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Spielberg (Austria);Spa-Francorchamps (Belgium);rodoviario;736.0;920.0;33.0;3.98235;29.01765;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Spielberg (Austria);Spa-Francorchamps (Belgium);aereo;736.0;736.0;33.0;3.38382;29.61618;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Spielberg (Austria);Budapest (Hungary);rodoviario;340.0;425.0;33.0;3.4;29.6;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Spielberg (Austria);Budapest (Hungary);aereo;340.0;340.0;33.0;3.31182;29.68818;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Spielberg (Austria);Monza (Italy);rodoviario;457.0;571.25;33.0;3.57206;29.42794;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Spielberg (Austria);Monza (Italy);aereo;457.0;457.0;33.0;3.33309;29.66691;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Spielberg (Austria);Madrid (Spain);rodoviario;1649.0;2061.25;33.0;5.325;27.675;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Spielberg (Austria);Madrid (Spain);aereo;1649.0;1649.0;33.0;3.54982;29.45018;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Spa-Francorchamps (Belgium);Monaco (Monaco);rodoviario;753.0;941.25;33.0;4.00735;28.99265;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Spa-Francorchamps (Belgium);Monaco (Monaco);aereo;753.0;753.0;33.0;3.38691;29.61309;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Spa-Francorchamps (Belgium);Portimão (Portugal);rodoviario;1871.0;2338.75;33.0;5.65147;27.34853;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Spa-Francorchamps (Belgium);Portimão (Portugal);aereo;1871.0;1871.0;33.0;3.59018;29.40982;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Spa-Francorchamps (Belgium);Silverstone (Great Britain);rodoviario;519.0;648.75;33.0;3.66324;29.33676;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Spa-Francorchamps (Belgium);Silverstone (Great Britain);aereo;519.0;519.0;33.0;3.34436;29.65564;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Spa-Francorchamps (Belgium);Spielberg (Austria);rodoviario;736.0;920.0;33.0;3.98235;29.01765;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Spa-Francorchamps (Belgium);Spielberg (Austria);aereo;736.0;736.0;33.0;3.38382;29.61618;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Spa-Francorchamps (Belgium);Budapest (Hungary);rodoviario;1017.0;1271.25;33.0;4.39559;28.60441;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Spa-Francorchamps (Belgium);Budapest (Hungary);aereo;1017.0;1017.0;33.0;3.43491;29.56509;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Spa-Francorchamps (Belgium);Monza (Italy);rodoviario;590.0;737.5;33.0;3.76765;29.23235;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Spa-Francorchamps (Belgium);Monza (Italy);aereo;590.0;590.0;33.0;3.35727;29.64273;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Spa-Francorchamps (Belgium);Madrid (Spain);rodoviario;1334.0;1667.5;33.0;4.86176;28.13824;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Spa-Francorchamps (Belgium);Madrid (Spain);aereo;1334.0;1334.0;33.0;3.49255;29.50745;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Budapest (Hungary);Monaco (Monaco);rodoviario;1013.0;1266.25;33.0;4.38971;28.61029;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Budapest (Hungary);Monaco (Monaco);aereo;1013.0;1013.0;33.0;3.43418;29.56582;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Budapest (Hungary);Portimão (Portugal);rodoviario;2543.0;3178.75;33.0;6.63971;26.36029;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Budapest (Hungary);Portimão (Portugal);aereo;2543.0;2543.0;33.0;3.71236;29.28764;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Budapest (Hungary);Silverstone (Great Britain);rodoviario;1531.0;1913.75;33.0;5.15147;27.84853;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Budapest (Hungary);Silverstone (Great Britain);aereo;1531.0;1531.0;33.0;3.52836;29.47164;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Budapest (Hungary);Spielberg (Austria);rodoviario;340.0;425.0;33.0;3.4;29.6;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Budapest (Hungary);Spielberg (Austria);aereo;340.0;340.0;33.0;3.31182;29.68818;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Budapest (Hungary);Spa-Francorchamps (Belgium);rodoviario;1017.0;1271.25;33.0;4.39559;28.60441;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Budapest (Hungary);Spa-Francorchamps (Belgium);aereo;1017.0;1017.0;33.0;3.43491;29.56509;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Budapest (Hungary);Monza (Italy);rodoviario;792.0;990.0;33.0;4.06471;28.93529;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Budapest (Hungary);Monza (Italy);aereo;792.0;792.0;33.0;3.394;29.606;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Budapest (Hungary);Madrid (Spain);rodoviario;1983.0;2478.75;33.0;5.81618;27.18382;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Budapest (Hungary);Madrid (Spain);aereo;1983.0;1983.0;33.0;3.61055;29.38945;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Monza (Italy);Monaco (Monaco);rodoviario;256.0;320.0;33.0;3.27647;29.72353;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Monza (Italy);Monaco (Monaco);aereo;256.0;256.0;33.0;3.29655;29.70345;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Monza (Italy);Portimão (Portugal);rodoviario;1755.0;2193.75;33.0;5.48088;27.51912;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Monza (Italy);Portimão (Portugal);aereo;1755.0;1755.0;33.0;3.56909;29.43091;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Monza (Italy);Silverstone (Great Britain);rodoviario;1039.0;1298.75;33.0;4.42794;28.57206;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Monza (Italy);Silverstone (Great Britain);aereo;1039.0;1039.0;33.0;3.43891;29.56109;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Monza (Italy);Spielberg (Austria);rodoviario;457.0;571.25;33.0;3.57206;29.42794;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Monza (Italy);Spielberg (Austria);aereo;457.0;457.0;33.0;3.33309;29.66691;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Monza (Italy);Spa-Francorchamps (Belgium);rodoviario;590.0;737.5;33.0;3.76765;29.23235;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Monza (Italy);Spa-Francorchamps (Belgium);aereo;590.0;590.0;33.0;3.35727;29.64273;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Monza (Italy);Budapest (Hungary);rodoviario;792.0;990.0;33.0;4.06471;28.93529;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Monza (Italy);Budapest (Hungary);aereo;792.0;792.0;33.0;3.394;29.606;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Monza (Italy);Madrid (Spain);rodoviario;1192.0;1490.0;33.0;4.65294;28.34706;1;VIAVEL_SEGUNDO_HIPOTESES
+13;14;4;4;Monza (Italy);Madrid (Spain);aereo;1192.0;1192.0;33.0;3.46673;29.53327;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Monaco (Monaco);Portimão (Portugal);rodoviario;1534.0;1917.5;5.0;5.15588;-0.15588;0;PRAZO_INSUFICIENTE
+14;15;4;4;Monaco (Monaco);Portimão (Portugal);aereo;1534.0;1534.0;5.0;3.52891;1.47109;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Monaco (Monaco);Silverstone (Great Britain);rodoviario;1119.0;1398.75;5.0;4.54559;0.45441;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Monaco (Monaco);Silverstone (Great Britain);aereo;1119.0;1119.0;5.0;3.45345;1.54655;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Monaco (Monaco);Spielberg (Austria);rodoviario;691.0;863.75;5.0;3.91618;1.08382;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Monaco (Monaco);Spielberg (Austria);aereo;691.0;691.0;5.0;3.37564;1.62436;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Monaco (Monaco);Spa-Francorchamps (Belgium);rodoviario;753.0;941.25;5.0;4.00735;0.99265;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Monaco (Monaco);Spa-Francorchamps (Belgium);aereo;753.0;753.0;5.0;3.38691;1.61309;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Monaco (Monaco);Budapest (Hungary);rodoviario;1013.0;1266.25;5.0;4.38971;0.61029;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Monaco (Monaco);Budapest (Hungary);aereo;1013.0;1013.0;5.0;3.43418;1.56582;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Monaco (Monaco);Monza (Italy);rodoviario;256.0;320.0;5.0;3.27647;1.72353;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Monaco (Monaco);Monza (Italy);aereo;256.0;256.0;5.0;3.29655;1.70345;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Monaco (Monaco);Madrid (Spain);rodoviario;980.0;1225.0;5.0;4.34118;0.65882;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Monaco (Monaco);Madrid (Spain);aereo;980.0;980.0;5.0;3.42818;1.57182;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Portimão (Portugal);Monaco (Monaco);rodoviario;1534.0;1917.5;5.0;5.15588;-0.15588;0;PRAZO_INSUFICIENTE
+14;15;4;4;Portimão (Portugal);Monaco (Monaco);aereo;1534.0;1534.0;5.0;3.52891;1.47109;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Portimão (Portugal);Silverstone (Great Britain);rodoviario;1755.0;2193.75;5.0;5.48088;-0.48088;0;PRAZO_INSUFICIENTE
+14;15;4;4;Portimão (Portugal);Silverstone (Great Britain);aereo;1755.0;1755.0;5.0;3.56909;1.43091;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Portimão (Portugal);Spielberg (Austria);rodoviario;2211.0;2763.75;5.0;6.15147;-1.15147;0;PRAZO_INSUFICIENTE
+14;15;4;4;Portimão (Portugal);Spielberg (Austria);aereo;2211.0;2211.0;5.0;3.652;1.348;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Portimão (Portugal);Spa-Francorchamps (Belgium);rodoviario;1871.0;2338.75;5.0;5.65147;-0.65147;0;PRAZO_INSUFICIENTE
+14;15;4;4;Portimão (Portugal);Spa-Francorchamps (Belgium);aereo;1871.0;1871.0;5.0;3.59018;1.40982;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Portimão (Portugal);Budapest (Hungary);rodoviario;2543.0;3178.75;5.0;6.63971;-1.63971;0;PRAZO_INSUFICIENTE
+14;15;4;4;Portimão (Portugal);Budapest (Hungary);aereo;2543.0;2543.0;5.0;3.71236;1.28764;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Portimão (Portugal);Monza (Italy);rodoviario;1755.0;2193.75;5.0;5.48088;-0.48088;0;PRAZO_INSUFICIENTE
+14;15;4;4;Portimão (Portugal);Monza (Italy);aereo;1755.0;1755.0;5.0;3.56909;1.43091;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Portimão (Portugal);Madrid (Spain);rodoviario;564.0;705.0;5.0;3.72941;1.27059;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Portimão (Portugal);Madrid (Spain);aereo;564.0;564.0;5.0;3.35255;1.64745;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Silverstone (Great Britain);Monaco (Monaco);rodoviario;1119.0;1398.75;5.0;4.54559;0.45441;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Silverstone (Great Britain);Monaco (Monaco);aereo;1119.0;1119.0;5.0;3.45345;1.54655;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Silverstone (Great Britain);Portimão (Portugal);rodoviario;1755.0;2193.75;5.0;5.48088;-0.48088;0;PRAZO_INSUFICIENTE
+14;15;4;4;Silverstone (Great Britain);Portimão (Portugal);aereo;1755.0;1755.0;5.0;3.56909;1.43091;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Silverstone (Great Britain);Spielberg (Austria);rodoviario;1255.0;1568.75;5.0;4.74559;0.25441;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Silverstone (Great Britain);Spielberg (Austria);aereo;1255.0;1255.0;5.0;3.47818;1.52182;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Silverstone (Great Britain);Spa-Francorchamps (Belgium);rodoviario;519.0;648.75;5.0;3.66324;1.33676;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Silverstone (Great Britain);Spa-Francorchamps (Belgium);aereo;519.0;519.0;5.0;3.34436;1.65564;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Silverstone (Great Britain);Budapest (Hungary);rodoviario;1531.0;1913.75;5.0;5.15147;-0.15147;0;PRAZO_INSUFICIENTE
+14;15;4;4;Silverstone (Great Britain);Budapest (Hungary);aereo;1531.0;1531.0;5.0;3.52836;1.47164;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Silverstone (Great Britain);Monza (Italy);rodoviario;1039.0;1298.75;5.0;4.42794;0.57206;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Silverstone (Great Britain);Monza (Italy);aereo;1039.0;1039.0;5.0;3.43891;1.56109;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Silverstone (Great Britain);Madrid (Spain);rodoviario;1306.0;1632.5;5.0;4.82059;0.17941;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Silverstone (Great Britain);Madrid (Spain);aereo;1306.0;1306.0;5.0;3.48745;1.51255;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Spielberg (Austria);Monaco (Monaco);rodoviario;691.0;863.75;5.0;3.91618;1.08382;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Spielberg (Austria);Monaco (Monaco);aereo;691.0;691.0;5.0;3.37564;1.62436;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Spielberg (Austria);Portimão (Portugal);rodoviario;2211.0;2763.75;5.0;6.15147;-1.15147;0;PRAZO_INSUFICIENTE
+14;15;4;4;Spielberg (Austria);Portimão (Portugal);aereo;2211.0;2211.0;5.0;3.652;1.348;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Spielberg (Austria);Silverstone (Great Britain);rodoviario;1255.0;1568.75;5.0;4.74559;0.25441;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Spielberg (Austria);Silverstone (Great Britain);aereo;1255.0;1255.0;5.0;3.47818;1.52182;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Spielberg (Austria);Spa-Francorchamps (Belgium);rodoviario;736.0;920.0;5.0;3.98235;1.01765;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Spielberg (Austria);Spa-Francorchamps (Belgium);aereo;736.0;736.0;5.0;3.38382;1.61618;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Spielberg (Austria);Budapest (Hungary);rodoviario;340.0;425.0;5.0;3.4;1.6;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Spielberg (Austria);Budapest (Hungary);aereo;340.0;340.0;5.0;3.31182;1.68818;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Spielberg (Austria);Monza (Italy);rodoviario;457.0;571.25;5.0;3.57206;1.42794;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Spielberg (Austria);Monza (Italy);aereo;457.0;457.0;5.0;3.33309;1.66691;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Spielberg (Austria);Madrid (Spain);rodoviario;1649.0;2061.25;5.0;5.325;-0.325;0;PRAZO_INSUFICIENTE
+14;15;4;4;Spielberg (Austria);Madrid (Spain);aereo;1649.0;1649.0;5.0;3.54982;1.45018;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Spa-Francorchamps (Belgium);Monaco (Monaco);rodoviario;753.0;941.25;5.0;4.00735;0.99265;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Spa-Francorchamps (Belgium);Monaco (Monaco);aereo;753.0;753.0;5.0;3.38691;1.61309;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Spa-Francorchamps (Belgium);Portimão (Portugal);rodoviario;1871.0;2338.75;5.0;5.65147;-0.65147;0;PRAZO_INSUFICIENTE
+14;15;4;4;Spa-Francorchamps (Belgium);Portimão (Portugal);aereo;1871.0;1871.0;5.0;3.59018;1.40982;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Spa-Francorchamps (Belgium);Silverstone (Great Britain);rodoviario;519.0;648.75;5.0;3.66324;1.33676;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Spa-Francorchamps (Belgium);Silverstone (Great Britain);aereo;519.0;519.0;5.0;3.34436;1.65564;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Spa-Francorchamps (Belgium);Spielberg (Austria);rodoviario;736.0;920.0;5.0;3.98235;1.01765;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Spa-Francorchamps (Belgium);Spielberg (Austria);aereo;736.0;736.0;5.0;3.38382;1.61618;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Spa-Francorchamps (Belgium);Budapest (Hungary);rodoviario;1017.0;1271.25;5.0;4.39559;0.60441;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Spa-Francorchamps (Belgium);Budapest (Hungary);aereo;1017.0;1017.0;5.0;3.43491;1.56509;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Spa-Francorchamps (Belgium);Monza (Italy);rodoviario;590.0;737.5;5.0;3.76765;1.23235;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Spa-Francorchamps (Belgium);Monza (Italy);aereo;590.0;590.0;5.0;3.35727;1.64273;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Spa-Francorchamps (Belgium);Madrid (Spain);rodoviario;1334.0;1667.5;5.0;4.86176;0.13824;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Spa-Francorchamps (Belgium);Madrid (Spain);aereo;1334.0;1334.0;5.0;3.49255;1.50745;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Budapest (Hungary);Monaco (Monaco);rodoviario;1013.0;1266.25;5.0;4.38971;0.61029;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Budapest (Hungary);Monaco (Monaco);aereo;1013.0;1013.0;5.0;3.43418;1.56582;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Budapest (Hungary);Portimão (Portugal);rodoviario;2543.0;3178.75;5.0;6.63971;-1.63971;0;PRAZO_INSUFICIENTE
+14;15;4;4;Budapest (Hungary);Portimão (Portugal);aereo;2543.0;2543.0;5.0;3.71236;1.28764;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Budapest (Hungary);Silverstone (Great Britain);rodoviario;1531.0;1913.75;5.0;5.15147;-0.15147;0;PRAZO_INSUFICIENTE
+14;15;4;4;Budapest (Hungary);Silverstone (Great Britain);aereo;1531.0;1531.0;5.0;3.52836;1.47164;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Budapest (Hungary);Spielberg (Austria);rodoviario;340.0;425.0;5.0;3.4;1.6;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Budapest (Hungary);Spielberg (Austria);aereo;340.0;340.0;5.0;3.31182;1.68818;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Budapest (Hungary);Spa-Francorchamps (Belgium);rodoviario;1017.0;1271.25;5.0;4.39559;0.60441;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Budapest (Hungary);Spa-Francorchamps (Belgium);aereo;1017.0;1017.0;5.0;3.43491;1.56509;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Budapest (Hungary);Monza (Italy);rodoviario;792.0;990.0;5.0;4.06471;0.93529;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Budapest (Hungary);Monza (Italy);aereo;792.0;792.0;5.0;3.394;1.606;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Budapest (Hungary);Madrid (Spain);rodoviario;1983.0;2478.75;5.0;5.81618;-0.81618;0;PRAZO_INSUFICIENTE
+14;15;4;4;Budapest (Hungary);Madrid (Spain);aereo;1983.0;1983.0;5.0;3.61055;1.38945;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Monza (Italy);Monaco (Monaco);rodoviario;256.0;320.0;5.0;3.27647;1.72353;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Monza (Italy);Monaco (Monaco);aereo;256.0;256.0;5.0;3.29655;1.70345;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Monza (Italy);Portimão (Portugal);rodoviario;1755.0;2193.75;5.0;5.48088;-0.48088;0;PRAZO_INSUFICIENTE
+14;15;4;4;Monza (Italy);Portimão (Portugal);aereo;1755.0;1755.0;5.0;3.56909;1.43091;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Monza (Italy);Silverstone (Great Britain);rodoviario;1039.0;1298.75;5.0;4.42794;0.57206;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Monza (Italy);Silverstone (Great Britain);aereo;1039.0;1039.0;5.0;3.43891;1.56109;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Monza (Italy);Spielberg (Austria);rodoviario;457.0;571.25;5.0;3.57206;1.42794;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Monza (Italy);Spielberg (Austria);aereo;457.0;457.0;5.0;3.33309;1.66691;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Monza (Italy);Spa-Francorchamps (Belgium);rodoviario;590.0;737.5;5.0;3.76765;1.23235;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Monza (Italy);Spa-Francorchamps (Belgium);aereo;590.0;590.0;5.0;3.35727;1.64273;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Monza (Italy);Budapest (Hungary);rodoviario;792.0;990.0;5.0;4.06471;0.93529;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Monza (Italy);Budapest (Hungary);aereo;792.0;792.0;5.0;3.394;1.606;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Monza (Italy);Madrid (Spain);rodoviario;1192.0;1490.0;5.0;4.65294;0.34706;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Monza (Italy);Madrid (Spain);aereo;1192.0;1192.0;5.0;3.46673;1.53327;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Madrid (Spain);Monaco (Monaco);rodoviario;980.0;1225.0;5.0;4.34118;0.65882;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Madrid (Spain);Monaco (Monaco);aereo;980.0;980.0;5.0;3.42818;1.57182;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Madrid (Spain);Portimão (Portugal);rodoviario;564.0;705.0;5.0;3.72941;1.27059;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Madrid (Spain);Portimão (Portugal);aereo;564.0;564.0;5.0;3.35255;1.64745;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Madrid (Spain);Silverstone (Great Britain);rodoviario;1306.0;1632.5;5.0;4.82059;0.17941;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Madrid (Spain);Silverstone (Great Britain);aereo;1306.0;1306.0;5.0;3.48745;1.51255;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Madrid (Spain);Spielberg (Austria);rodoviario;1649.0;2061.25;5.0;5.325;-0.325;0;PRAZO_INSUFICIENTE
+14;15;4;4;Madrid (Spain);Spielberg (Austria);aereo;1649.0;1649.0;5.0;3.54982;1.45018;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Madrid (Spain);Spa-Francorchamps (Belgium);rodoviario;1334.0;1667.5;5.0;4.86176;0.13824;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Madrid (Spain);Spa-Francorchamps (Belgium);aereo;1334.0;1334.0;5.0;3.49255;1.50745;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Madrid (Spain);Budapest (Hungary);rodoviario;1983.0;2478.75;5.0;5.81618;-0.81618;0;PRAZO_INSUFICIENTE
+14;15;4;4;Madrid (Spain);Budapest (Hungary);aereo;1983.0;1983.0;5.0;3.61055;1.38945;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Madrid (Spain);Monza (Italy);rodoviario;1192.0;1490.0;5.0;4.65294;0.34706;1;VIAVEL_SEGUNDO_HIPOTESES
+14;15;4;4;Madrid (Spain);Monza (Italy);aereo;1192.0;1192.0;5.0;3.46673;1.53327;1;VIAVEL_SEGUNDO_HIPOTESES
+15;16;4;5;Monaco (Monaco);Baku (Azerbaijan);rodoviario;3485.0;4356.25;12.0;8.025;3.975;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+15;16;4;5;Monaco (Monaco);Baku (Azerbaijan);aereo;3485.0;3485.0;12.0;3.88364;8.11636;1;VIAVEL_SEGUNDO_HIPOTESES
+15;16;4;5;Monaco (Monaco);Türkiye (Istanbul);rodoviario;1828.0;2285.0;12.0;5.58824;6.41176;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+15;16;4;5;Monaco (Monaco);Türkiye (Istanbul);aereo;1828.0;1828.0;12.0;3.58236;8.41764;1;VIAVEL_SEGUNDO_HIPOTESES
+15;16;4;5;Portimão (Portugal);Baku (Azerbaijan);rodoviario;4987.0;6233.75;12.0;10.23382;1.76618;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+15;16;4;5;Portimão (Portugal);Baku (Azerbaijan);aereo;4987.0;4987.0;12.0;4.15673;7.84327;1;VIAVEL_SEGUNDO_HIPOTESES
+15;16;4;5;Portimão (Portugal);Türkiye (Istanbul);rodoviario;3282.0;4102.5;12.0;7.72647;4.27353;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+15;16;4;5;Portimão (Portugal);Türkiye (Istanbul);aereo;3282.0;3282.0;12.0;3.84673;8.15327;1;VIAVEL_SEGUNDO_HIPOTESES
+15;16;4;5;Silverstone (Great Britain);Baku (Azerbaijan);rodoviario;4031.0;5038.75;12.0;8.82794;3.17206;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+15;16;4;5;Silverstone (Great Britain);Baku (Azerbaijan);aereo;4031.0;4031.0;12.0;3.98291;8.01709;1;VIAVEL_SEGUNDO_HIPOTESES
+15;16;4;5;Silverstone (Great Britain);Türkiye (Istanbul);rodoviario;2609.0;3261.25;12.0;6.73676;5.26324;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+15;16;4;5;Silverstone (Great Britain);Türkiye (Istanbul);aereo;2609.0;2609.0;12.0;3.72436;8.27564;1;VIAVEL_SEGUNDO_HIPOTESES
+15;16;4;5;Spielberg (Austria);Baku (Azerbaijan);rodoviario;2891.0;3613.75;12.0;7.15147;4.84853;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+15;16;4;5;Spielberg (Austria);Baku (Azerbaijan);aereo;2891.0;2891.0;12.0;3.77564;8.22436;1;VIAVEL_SEGUNDO_HIPOTESES
+15;16;4;5;Spielberg (Austria);Türkiye (Istanbul);rodoviario;1358.0;1697.5;12.0;4.89706;7.10294;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+15;16;4;5;Spielberg (Austria);Türkiye (Istanbul);aereo;1358.0;1358.0;12.0;3.49691;8.50309;1;VIAVEL_SEGUNDO_HIPOTESES
+15;16;4;5;Spa-Francorchamps (Belgium);Baku (Azerbaijan);rodoviario;3545.0;4431.25;12.0;8.11324;3.88676;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+15;16;4;5;Spa-Francorchamps (Belgium);Baku (Azerbaijan);aereo;3545.0;3545.0;12.0;3.89455;8.10545;1;VIAVEL_SEGUNDO_HIPOTESES
+15;16;4;5;Spa-Francorchamps (Belgium);Türkiye (Istanbul);rodoviario;2090.0;2612.5;12.0;5.97353;6.02647;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+15;16;4;5;Spa-Francorchamps (Belgium);Türkiye (Istanbul);aereo;2090.0;2090.0;12.0;3.63;8.37;1;VIAVEL_SEGUNDO_HIPOTESES
+15;16;4;5;Budapest (Hungary);Baku (Azerbaijan);rodoviario;2557.0;3196.25;12.0;6.66029;5.33971;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+15;16;4;5;Budapest (Hungary);Baku (Azerbaijan);aereo;2557.0;2557.0;12.0;3.71491;8.28509;1;VIAVEL_SEGUNDO_HIPOTESES
+15;16;4;5;Budapest (Hungary);Türkiye (Istanbul);rodoviario;1093.0;1366.25;12.0;4.50735;7.49265;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+15;16;4;5;Budapest (Hungary);Türkiye (Istanbul);aereo;1093.0;1093.0;12.0;3.44873;8.55127;1;VIAVEL_SEGUNDO_HIPOTESES
+15;16;4;5;Monza (Italy);Baku (Azerbaijan);rodoviario;3314.0;4142.5;12.0;7.77353;4.22647;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+15;16;4;5;Monza (Italy);Baku (Azerbaijan);aereo;3314.0;3314.0;12.0;3.85255;8.14745;1;VIAVEL_SEGUNDO_HIPOTESES
+15;16;4;5;Monza (Italy);Türkiye (Istanbul);rodoviario;1704.0;2130.0;12.0;5.40588;6.59412;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+15;16;4;5;Monza (Italy);Türkiye (Istanbul);aereo;1704.0;1704.0;12.0;3.55982;8.44018;1;VIAVEL_SEGUNDO_HIPOTESES
+15;16;4;5;Madrid (Spain);Baku (Azerbaijan);rodoviario;4454.0;5567.5;12.0;9.45;2.55;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+15;16;4;5;Madrid (Spain);Baku (Azerbaijan);aereo;4454.0;4454.0;12.0;4.05982;7.94018;1;VIAVEL_SEGUNDO_HIPOTESES
+15;16;4;5;Madrid (Spain);Türkiye (Istanbul);rodoviario;2768.0;3460.0;12.0;6.97059;5.02941;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+15;16;4;5;Madrid (Spain);Türkiye (Istanbul);aereo;2768.0;2768.0;12.0;3.75327;8.24673;1;VIAVEL_SEGUNDO_HIPOTESES
+16;17;5;5;Baku (Azerbaijan);Türkiye (Istanbul);rodoviario;1722.0;2152.5;5.0;5.43235;-0.43235;0;PRAZO_INSUFICIENTE
+16;17;5;5;Baku (Azerbaijan);Türkiye (Istanbul);aereo;1722.0;1722.0;5.0;3.56309;1.43691;1;VIAVEL_SEGUNDO_HIPOTESES
+16;17;5;5;Türkiye (Istanbul);Baku (Azerbaijan);rodoviario;1722.0;2152.5;5.0;5.43235;-0.43235;0;PRAZO_INSUFICIENTE
+16;17;5;5;Türkiye (Istanbul);Baku (Azerbaijan);aereo;1722.0;1722.0;5.0;3.56309;1.43691;1;VIAVEL_SEGUNDO_HIPOTESES
+17;18;5;6;Baku (Azerbaijan);Singapore (Singapore);rodoviario;6947.0;8683.75;5.0;13.11618;-8.11618;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+17;18;5;6;Baku (Azerbaijan);Singapore (Singapore);aereo;6947.0;6947.0;5.0;4.51309;0.48691;1;VIAVEL_SEGUNDO_HIPOTESES
+17;18;5;6;Türkiye (Istanbul);Singapore (Singapore);rodoviario;8613.0;10766.25;5.0;15.56618;-10.56618;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+17;18;5;6;Türkiye (Istanbul);Singapore (Singapore);aereo;8613.0;8613.0;5.0;4.816;0.184;1;VIAVEL_SEGUNDO_HIPOTESES
+18;19;6;7;Singapore (Singapore);Austin (USA);rodoviario;15843.0;19803.75;12.0;26.19853;-14.19853;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+18;19;6;7;Singapore (Singapore);Austin (USA);aereo;15843.0;15843.0;12.0;6.13055;5.86945;1;VIAVEL_SEGUNDO_HIPOTESES
+18;19;6;7;Singapore (Singapore);Mexico City (Mexico);rodoviario;16613.0;20766.25;12.0;27.33088;-15.33088;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+18;19;6;7;Singapore (Singapore);Mexico City (Mexico);aereo;16613.0;16613.0;12.0;6.27055;5.72945;1;VIAVEL_SEGUNDO_HIPOTESES
+18;19;6;7;Singapore (Singapore);São Paulo (Brazil);rodoviario;15983.0;19978.75;12.0;26.40441;-14.40441;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+18;19;6;7;Singapore (Singapore);São Paulo (Brazil);aereo;15983.0;15983.0;12.0;6.156;5.844;1;VIAVEL_SEGUNDO_HIPOTESES
+18;19;6;7;Singapore (Singapore);Las Vegas (USA);rodoviario;14220.0;17775.0;12.0;23.81176;-11.81176;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+18;19;6;7;Singapore (Singapore);Las Vegas (USA);aereo;14220.0;14220.0;12.0;5.83545;6.16455;1;VIAVEL_SEGUNDO_HIPOTESES
+19;20;7;7;Austin (USA);Mexico City (Mexico);rodoviario;1202.0;1502.5;5.0;4.66765;0.33235;1;VIAVEL_SEGUNDO_HIPOTESES
+19;20;7;7;Austin (USA);Mexico City (Mexico);aereo;1202.0;1202.0;5.0;3.46855;1.53145;1;VIAVEL_SEGUNDO_HIPOTESES
+19;20;7;7;Austin (USA);São Paulo (Brazil);rodoviario;8085.0;10106.25;5.0;14.78971;-9.78971;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+19;20;7;7;Austin (USA);São Paulo (Brazil);aereo;8085.0;8085.0;5.0;4.72;0.28;1;VIAVEL_SEGUNDO_HIPOTESES
+19;20;7;7;Austin (USA);Las Vegas (USA);rodoviario;1760.0;2200.0;5.0;4.98824;0.01176;1;VIAVEL_SEGUNDO_HIPOTESES
+19;20;7;7;Austin (USA);Las Vegas (USA);aereo;1760.0;1760.0;5.0;3.07;1.93;1;VIAVEL_SEGUNDO_HIPOTESES
+19;20;7;7;Mexico City (Mexico);Austin (USA);rodoviario;1202.0;1502.5;5.0;4.66765;0.33235;1;VIAVEL_SEGUNDO_HIPOTESES
+19;20;7;7;Mexico City (Mexico);Austin (USA);aereo;1202.0;1202.0;5.0;3.46855;1.53145;1;VIAVEL_SEGUNDO_HIPOTESES
+19;20;7;7;Mexico City (Mexico);São Paulo (Brazil);rodoviario;7431.0;9288.75;5.0;13.82794;-8.82794;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+19;20;7;7;Mexico City (Mexico);São Paulo (Brazil);aereo;7431.0;7431.0;5.0;4.60109;0.39891;1;VIAVEL_SEGUNDO_HIPOTESES
+19;20;7;7;Mexico City (Mexico);Las Vegas (USA);rodoviario;2433.0;3041.25;5.0;6.47794;-1.47794;0;PRAZO_INSUFICIENTE
+19;20;7;7;Mexico City (Mexico);Las Vegas (USA);aereo;2433.0;2433.0;5.0;3.69236;1.30764;1;VIAVEL_SEGUNDO_HIPOTESES
+19;20;7;7;São Paulo (Brazil);Austin (USA);rodoviario;8085.0;10106.25;5.0;14.78971;-9.78971;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+19;20;7;7;São Paulo (Brazil);Austin (USA);aereo;8085.0;8085.0;5.0;4.72;0.28;1;VIAVEL_SEGUNDO_HIPOTESES
+19;20;7;7;São Paulo (Brazil);Mexico City (Mexico);rodoviario;7431.0;9288.75;5.0;13.82794;-8.82794;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+19;20;7;7;São Paulo (Brazil);Mexico City (Mexico);aereo;7431.0;7431.0;5.0;4.60109;0.39891;1;VIAVEL_SEGUNDO_HIPOTESES
+19;20;7;7;São Paulo (Brazil);Las Vegas (USA);rodoviario;9788.0;12235.0;5.0;17.29412;-12.29412;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+19;20;7;7;São Paulo (Brazil);Las Vegas (USA);aereo;9788.0;9788.0;5.0;5.02964;-0.02964;0;PRAZO_INSUFICIENTE
+19;20;7;7;Las Vegas (USA);Austin (USA);rodoviario;1760.0;2200.0;5.0;4.98824;0.01176;1;VIAVEL_SEGUNDO_HIPOTESES
+19;20;7;7;Las Vegas (USA);Austin (USA);aereo;1760.0;1760.0;5.0;3.07;1.93;1;VIAVEL_SEGUNDO_HIPOTESES
+19;20;7;7;Las Vegas (USA);Mexico City (Mexico);rodoviario;2433.0;3041.25;5.0;6.47794;-1.47794;0;PRAZO_INSUFICIENTE
+19;20;7;7;Las Vegas (USA);Mexico City (Mexico);aereo;2433.0;2433.0;5.0;3.69236;1.30764;1;VIAVEL_SEGUNDO_HIPOTESES
+19;20;7;7;Las Vegas (USA);São Paulo (Brazil);rodoviario;9788.0;12235.0;5.0;17.29412;-12.29412;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+19;20;7;7;Las Vegas (USA);São Paulo (Brazil);aereo;9788.0;9788.0;5.0;5.02964;-0.02964;0;PRAZO_INSUFICIENTE
+20;21;7;7;Austin (USA);Mexico City (Mexico);rodoviario;1202.0;1502.5;5.0;4.66765;0.33235;1;VIAVEL_SEGUNDO_HIPOTESES
+20;21;7;7;Austin (USA);Mexico City (Mexico);aereo;1202.0;1202.0;5.0;3.46855;1.53145;1;VIAVEL_SEGUNDO_HIPOTESES
+20;21;7;7;Austin (USA);São Paulo (Brazil);rodoviario;8085.0;10106.25;5.0;14.78971;-9.78971;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+20;21;7;7;Austin (USA);São Paulo (Brazil);aereo;8085.0;8085.0;5.0;4.72;0.28;1;VIAVEL_SEGUNDO_HIPOTESES
+20;21;7;7;Austin (USA);Las Vegas (USA);rodoviario;1760.0;2200.0;5.0;4.98824;0.01176;1;VIAVEL_SEGUNDO_HIPOTESES
+20;21;7;7;Austin (USA);Las Vegas (USA);aereo;1760.0;1760.0;5.0;3.07;1.93;1;VIAVEL_SEGUNDO_HIPOTESES
+20;21;7;7;Mexico City (Mexico);Austin (USA);rodoviario;1202.0;1502.5;5.0;4.66765;0.33235;1;VIAVEL_SEGUNDO_HIPOTESES
+20;21;7;7;Mexico City (Mexico);Austin (USA);aereo;1202.0;1202.0;5.0;3.46855;1.53145;1;VIAVEL_SEGUNDO_HIPOTESES
+20;21;7;7;Mexico City (Mexico);São Paulo (Brazil);rodoviario;7431.0;9288.75;5.0;13.82794;-8.82794;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+20;21;7;7;Mexico City (Mexico);São Paulo (Brazil);aereo;7431.0;7431.0;5.0;4.60109;0.39891;1;VIAVEL_SEGUNDO_HIPOTESES
+20;21;7;7;Mexico City (Mexico);Las Vegas (USA);rodoviario;2433.0;3041.25;5.0;6.47794;-1.47794;0;PRAZO_INSUFICIENTE
+20;21;7;7;Mexico City (Mexico);Las Vegas (USA);aereo;2433.0;2433.0;5.0;3.69236;1.30764;1;VIAVEL_SEGUNDO_HIPOTESES
+20;21;7;7;São Paulo (Brazil);Austin (USA);rodoviario;8085.0;10106.25;5.0;14.78971;-9.78971;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+20;21;7;7;São Paulo (Brazil);Austin (USA);aereo;8085.0;8085.0;5.0;4.72;0.28;1;VIAVEL_SEGUNDO_HIPOTESES
+20;21;7;7;São Paulo (Brazil);Mexico City (Mexico);rodoviario;7431.0;9288.75;5.0;13.82794;-8.82794;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+20;21;7;7;São Paulo (Brazil);Mexico City (Mexico);aereo;7431.0;7431.0;5.0;4.60109;0.39891;1;VIAVEL_SEGUNDO_HIPOTESES
+20;21;7;7;São Paulo (Brazil);Las Vegas (USA);rodoviario;9788.0;12235.0;5.0;17.29412;-12.29412;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+20;21;7;7;São Paulo (Brazil);Las Vegas (USA);aereo;9788.0;9788.0;5.0;5.02964;-0.02964;0;PRAZO_INSUFICIENTE
+20;21;7;7;Las Vegas (USA);Austin (USA);rodoviario;1760.0;2200.0;5.0;4.98824;0.01176;1;VIAVEL_SEGUNDO_HIPOTESES
+20;21;7;7;Las Vegas (USA);Austin (USA);aereo;1760.0;1760.0;5.0;3.07;1.93;1;VIAVEL_SEGUNDO_HIPOTESES
+20;21;7;7;Las Vegas (USA);Mexico City (Mexico);rodoviario;2433.0;3041.25;5.0;6.47794;-1.47794;0;PRAZO_INSUFICIENTE
+20;21;7;7;Las Vegas (USA);Mexico City (Mexico);aereo;2433.0;2433.0;5.0;3.69236;1.30764;1;VIAVEL_SEGUNDO_HIPOTESES
+20;21;7;7;Las Vegas (USA);São Paulo (Brazil);rodoviario;9788.0;12235.0;5.0;17.29412;-12.29412;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+20;21;7;7;Las Vegas (USA);São Paulo (Brazil);aereo;9788.0;9788.0;5.0;5.02964;-0.02964;0;PRAZO_INSUFICIENTE
+21;22;7;7;Austin (USA);Mexico City (Mexico);rodoviario;1202.0;1502.5;11.0;4.66765;6.33235;1;VIAVEL_SEGUNDO_HIPOTESES
+21;22;7;7;Austin (USA);Mexico City (Mexico);aereo;1202.0;1202.0;11.0;3.46855;7.53145;1;VIAVEL_SEGUNDO_HIPOTESES
+21;22;7;7;Austin (USA);São Paulo (Brazil);rodoviario;8085.0;10106.25;11.0;14.78971;-3.78971;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+21;22;7;7;Austin (USA);São Paulo (Brazil);aereo;8085.0;8085.0;11.0;4.72;6.28;1;VIAVEL_SEGUNDO_HIPOTESES
+21;22;7;7;Austin (USA);Las Vegas (USA);rodoviario;1760.0;2200.0;11.0;4.98824;6.01176;1;VIAVEL_SEGUNDO_HIPOTESES
+21;22;7;7;Austin (USA);Las Vegas (USA);aereo;1760.0;1760.0;11.0;3.07;7.93;1;VIAVEL_SEGUNDO_HIPOTESES
+21;22;7;7;Mexico City (Mexico);Austin (USA);rodoviario;1202.0;1502.5;11.0;4.66765;6.33235;1;VIAVEL_SEGUNDO_HIPOTESES
+21;22;7;7;Mexico City (Mexico);Austin (USA);aereo;1202.0;1202.0;11.0;3.46855;7.53145;1;VIAVEL_SEGUNDO_HIPOTESES
+21;22;7;7;Mexico City (Mexico);São Paulo (Brazil);rodoviario;7431.0;9288.75;11.0;13.82794;-2.82794;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+21;22;7;7;Mexico City (Mexico);São Paulo (Brazil);aereo;7431.0;7431.0;11.0;4.60109;6.39891;1;VIAVEL_SEGUNDO_HIPOTESES
+21;22;7;7;Mexico City (Mexico);Las Vegas (USA);rodoviario;2433.0;3041.25;11.0;6.47794;4.52206;1;VIAVEL_SEGUNDO_HIPOTESES
+21;22;7;7;Mexico City (Mexico);Las Vegas (USA);aereo;2433.0;2433.0;11.0;3.69236;7.30764;1;VIAVEL_SEGUNDO_HIPOTESES
+21;22;7;7;São Paulo (Brazil);Austin (USA);rodoviario;8085.0;10106.25;11.0;14.78971;-3.78971;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+21;22;7;7;São Paulo (Brazil);Austin (USA);aereo;8085.0;8085.0;11.0;4.72;6.28;1;VIAVEL_SEGUNDO_HIPOTESES
+21;22;7;7;São Paulo (Brazil);Mexico City (Mexico);rodoviario;7431.0;9288.75;11.0;13.82794;-2.82794;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+21;22;7;7;São Paulo (Brazil);Mexico City (Mexico);aereo;7431.0;7431.0;11.0;4.60109;6.39891;1;VIAVEL_SEGUNDO_HIPOTESES
+21;22;7;7;São Paulo (Brazil);Las Vegas (USA);rodoviario;9788.0;12235.0;11.0;17.29412;-6.29412;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+21;22;7;7;São Paulo (Brazil);Las Vegas (USA);aereo;9788.0;9788.0;11.0;5.02964;5.97036;1;VIAVEL_SEGUNDO_HIPOTESES
+21;22;7;7;Las Vegas (USA);Austin (USA);rodoviario;1760.0;2200.0;11.0;4.98824;6.01176;1;VIAVEL_SEGUNDO_HIPOTESES
+21;22;7;7;Las Vegas (USA);Austin (USA);aereo;1760.0;1760.0;11.0;3.07;7.93;1;VIAVEL_SEGUNDO_HIPOTESES
+21;22;7;7;Las Vegas (USA);Mexico City (Mexico);rodoviario;2433.0;3041.25;11.0;6.47794;4.52206;1;VIAVEL_SEGUNDO_HIPOTESES
+21;22;7;7;Las Vegas (USA);Mexico City (Mexico);aereo;2433.0;2433.0;11.0;3.69236;7.30764;1;VIAVEL_SEGUNDO_HIPOTESES
+21;22;7;7;Las Vegas (USA);São Paulo (Brazil);rodoviario;9788.0;12235.0;11.0;17.29412;-6.29412;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+21;22;7;7;Las Vegas (USA);São Paulo (Brazil);aereo;9788.0;9788.0;11.0;5.02964;5.97036;1;VIAVEL_SEGUNDO_HIPOTESES
+22;23;7;8;Austin (USA);Lusail (Qatar);rodoviario;13008.0;16260.0;13.0;22.02941;-9.02941;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+22;23;7;8;Austin (USA);Lusail (Qatar);aereo;13008.0;13008.0;13.0;5.61509;7.38491;1;VIAVEL_SEGUNDO_HIPOTESES
+22;23;7;8;Austin (USA);Yas Island (Abu Dhabi);rodoviario;13261.0;16576.25;13.0;22.40147;-9.40147;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+22;23;7;8;Austin (USA);Yas Island (Abu Dhabi);aereo;13261.0;13261.0;13.0;5.66109;7.33891;1;VIAVEL_SEGUNDO_HIPOTESES
+22;23;7;8;Mexico City (Mexico);Lusail (Qatar);rodoviario;14094.0;17617.5;13.0;23.62647;-10.62647;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+22;23;7;8;Mexico City (Mexico);Lusail (Qatar);aereo;14094.0;14094.0;13.0;5.81255;7.18745;1;VIAVEL_SEGUNDO_HIPOTESES
+22;23;7;8;Mexico City (Mexico);Yas Island (Abu Dhabi);rodoviario;14366.0;17957.5;13.0;24.02647;-11.02647;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+22;23;7;8;Mexico City (Mexico);Yas Island (Abu Dhabi);aereo;14366.0;14366.0;13.0;5.862;7.138;1;VIAVEL_SEGUNDO_HIPOTESES
+22;23;7;8;São Paulo (Brazil);Lusail (Qatar);rodoviario;11884.0;14855.0;13.0;20.37647;-7.37647;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+22;23;7;8;São Paulo (Brazil);Lusail (Qatar);aereo;11884.0;11884.0;13.0;5.41073;7.58927;1;VIAVEL_SEGUNDO_HIPOTESES
+22;23;7;8;São Paulo (Brazil);Yas Island (Abu Dhabi);rodoviario;12149.0;15186.25;13.0;20.76618;-7.76618;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+22;23;7;8;São Paulo (Brazil);Yas Island (Abu Dhabi);aereo;12149.0;12149.0;13.0;5.45891;7.54109;1;VIAVEL_SEGUNDO_HIPOTESES
+22;23;7;8;Las Vegas (USA);Lusail (Qatar);rodoviario;13023.0;16278.75;13.0;22.05147;-9.05147;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+22;23;7;8;Las Vegas (USA);Lusail (Qatar);aereo;13023.0;13023.0;13.0;5.61782;7.38218;1;VIAVEL_SEGUNDO_HIPOTESES
+22;23;7;8;Las Vegas (USA);Yas Island (Abu Dhabi);rodoviario;13194.0;16492.5;13.0;22.30294;-9.30294;0;SEM_CORREDOR_RODOVIARIO_MODELADO
+22;23;7;8;Las Vegas (USA);Yas Island (Abu Dhabi);aereo;13194.0;13194.0;13.0;5.64891;7.35109;1;VIAVEL_SEGUNDO_HIPOTESES
+23;24;8;8;Lusail (Qatar);Yas Island (Abu Dhabi);rodoviario;337.0;421.25;5.0;3.39559;1.60441;1;VIAVEL_SEGUNDO_HIPOTESES
+23;24;8;8;Lusail (Qatar);Yas Island (Abu Dhabi);aereo;337.0;337.0;5.0;3.31127;1.68873;1;VIAVEL_SEGUNDO_HIPOTESES
+23;24;8;8;Yas Island (Abu Dhabi);Lusail (Qatar);rodoviario;337.0;421.25;5.0;3.39559;1.60441;1;VIAVEL_SEGUNDO_HIPOTESES
+23;24;8;8;Yas Island (Abu Dhabi);Lusail (Qatar);aereo;337.0;337.0;5.0;3.31127;1.68873;1;VIAVEL_SEGUNDO_HIPOTESES

@@ -1,0 +1,6 @@
+﻿cenario;distancia_total_km;km_internos;km_entre_blocos;reducao_percentual;pontos_clima;pontos_cultura;lambda_clima;lambda_cultura;gap_solver;status_solver;transicoes_aereas;transicoes_rodoviarias;folga_minima_dias
+00_referencia;116001.0;41881.0;74120.0;0.0;5;24;0.0;0.0;;REFERENCIA;;;
+01_distancia_minima;91655.0;29767.0;61888.0;20.99;6;20;0.0;0.0;0.0;0;11;12;0.012
+02_somente_clima;91655.0;29767.0;61888.0;20.99;6;20;1000.0;0.0;0.0;0;11;12;0.012
+03_somente_cultura;95275.0;31390.0;63885.0;17.87;7;13;0.0;1000.0;0.0;0;12;11;0.012
+04_clima_e_cultura;95727.0;29653.0;66074.0;17.48;5;13;1000.0;1000.0;0.0;0;11;12;0.012

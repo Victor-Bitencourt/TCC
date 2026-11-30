@@ -1,0 +1,6 @@
+﻿peso_variado;valor_variado;lambda_clima_km_por_ponto;lambda_cultura_km_por_ponto;distancia_total_km;km_dentro_blocos;km_entre_blocos;pontos_climaticos;pontos_culturais;gap_solver;status_solver;otimo_comprovado;duracao_s;status;erro
+cultura;0.0;1000.0;0.0;91655.0;29767.0;61888.0;6;20;0.0;0;1;0.13;OK;
+cultura;500.0;1000.0;500.0;93574.0;29705.0;63869.0;5;16;0.0;0;1;0.11;OK;
+cultura;1000.0;1000.0;1000.0;95727.0;29653.0;66074.0;5;13;0.0;0;1;0.13;OK;
+cultura;2500.0;1000.0;2500.0;100005.0;31538.0;68467.0;5;11;0.0;0;1;0.13;OK;
+cultura;5000.0;1000.0;5000.0;100005.0;31538.0;68467.0;5;11;0.0;0;1;0.12;OK;

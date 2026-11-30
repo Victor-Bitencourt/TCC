@@ -1,0 +1,53 @@
+% Equacoes do modelo do TCC – v6 (usar no Word: Alt+=, inserir como LaTeX).
+% Uma carga critica sequencial; oito blocos e 24 corridas.
+% T^- = {1,...,23}; I = {1,...,24}; M = {rodoviario,aereo,ferroviario elegivel}
+
+% (1) FUNCAO OBJETIVO EXPANDIDA COM TODOS OS INDICES
+\min Z = \sum_{t\in T^-}\sum_{i\in I}\sum_{j\in I}\sum_{m\in M} d_{ij}y_{ijtm}
++ \lambda_c\sum_{t\in T}\sum_{\substack{i\in I\\(i,t)\in A_c}}(s_{it}-1)x_{it}
++ \lambda_u\sum_{t\in T}\sum_{\substack{i\in I\\(i,t)\in A_u}}(h_{it}-1)x_{it}
+
+% (2) DISTANCIA TOTAL
+D=\sum_{t\in T^-}\sum_{i\in I}\sum_{j\in I}\sum_{m\in M}d_{ij}y_{ijtm}
+
+% (3) PENALIDADE CLIMATICA – somente atribuicoes com dados
+P_c=\sum_{t\in T}\sum_{\substack{i\in I\\(i,t)\in A_c}}(s_{it}-1)x_{it}
+
+% (4) PENALIDADE CULTURAL – somente atribuicoes com dados
+P_u=\sum_{t\in T}\sum_{\substack{i\in I\\(i,t)\in A_u}}(h_{it}-1)x_{it}
+
+% (5) VERSAO ABREVIADA
+\min Z = D+\lambda_c P_c+\lambda_u P_u
+
+% (6) CADA CIRCUITO UMA UNICA VEZ
+\sum_{t\in T}x_{it}=1,\quad\forall i\in I
+
+% (7) UMA CORRIDA POR POSICAO
+\sum_{i\in I}x_{it}=1,\quad\forall t\in T
+
+% (8) LIGACOES DE SAIDA
+\sum_{j\in I}\sum_{m\in M}y_{ijtm}=x_{it},\quad\forall i\in I,\;t\in T^-
+
+% (9) LIGACOES DE ENTRADA
+\sum_{i\in I}\sum_{m\in M}y_{ijtm}=x_{j,t+1},\quad\forall j\in I,\;t\in T^-
+
+% (10) BLOCO FIXO
+x_{it}=0,\quad\forall(i,t)\in I\times T:\; b(i)\ne b(t)
+
+% (11) PRAZO LOGISTICO - se uma transicao for escolhida
+\tau_{ijtm}\,y_{ijtm}\le\Delta_t,\quad\forall(i,j,t,m)\in A_L
+
+% (12) VARIAVEIS BINARIAS E DOMINIO
+x_{it}\in\{0,1\},\quad\forall(i,t)\in I\times T
+
+y_{ijtm}\in\{0,1\},\quad\forall(i,j,t,m)\in A_L
+
+% (13) INDICADOR DE REDUCAO DE DISTANCIA
+R_D=100\frac{D_{\mathrm{ref}}-D_{\mathrm{opt}}}{D_{\mathrm{ref}}}
+
+% Conjuntos: T^-={1,...,23}, I={1,...,24}; A_c/A_u = atribuicoes com dados; 
+% A_L = arcos de transporte ELEGIVEIS por tempo, corredor e data.
+% Restricao de prazos operacionalmente aplicada por exclusao dos arcos cujo tau>Delta.
+% Somatorias em I x I x M usam y=0 para arcos inexistentes ou inelegiveis;
+% no codigo, somente os arcos elegiveis em A_L sao criados.
+% Nao existe parcela alfa_a*D_a na funcao objetivo.
