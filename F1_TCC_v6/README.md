@@ -1,4 +1,4 @@
-# TCC F1 2027 – versão 6 (correções solicitadas pelo orientador)
+# TCC F1 2027
 
 **Tema:** Otimização de distâncias na programação logística do calendário de 2027 da Fórmula 1.
 
