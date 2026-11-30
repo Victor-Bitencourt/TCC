@@ -35,10 +35,6 @@ python analise_logistica.py --buffers-dias 0.25 0.5 0.75 --peso-clima-km 1000 --
 
 **Nota:** Os 8 blocos e os 24 fins de semana ficam intocados. O programa pode alterar a ordem dos circuitos *dentro* de cada bloco e, com isso, minimizar também as 7 conexões entre blocos. Nenhum circuito muda de bloco.
 
-## Equações e texto acadêmico
-
-Use o arquivo `equacoes_latex.tex`: objetivo com índices nas três parcelas, restrições com domínios, orçamento de tempo logístico e hipótese de transporte. A penalidade modal foi retirada. Não inclua a equação de emissões como resultado implementado; no máximo descreva-a como trabalho futuro.
-
 ## Principais arquivos
 
 - `otimizar_tcc.py`: base dos dados, clima/cultura, solução principal;
