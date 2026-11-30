@@ -2,14 +2,6 @@
 
 **Tema:** Otimização de distâncias na programação logística do calendário de 2027 da Fórmula 1.
 
-## O que foi modificado
-
-1. A função objetivo **não** possui qualquer coeficiente associado ao transporte aéreo, rodoviário ou ferroviário. Os modais só entram na viabilidade temporal de cada ligação. O modal exposto no relatório é escolha descritiva determinística dentre os elegíveis (rodoviário, ferroviário, aéreo), **não** medição de emissões.
-2. A análise de sensibilidade é **unifatorial** (OAT): uma variável por experimento, com a outra fixa. Não há mais grade clima × cultura.
-3. Terminal apresenta resumo tabular, distâncias internas e externas, percentuais, status do solver e o calendário detalhado com blocos.
-4. Cenários comparativos agora são: (00) referência, (01) mínima distância, (02) só peso climático, (03) só peso cultural, (04) clima+cultura. **Os resultados de C3 com penalização aérea da v5 não devem mais ser citados como resultados do modelo atual.**
-5. Não há quantificação de CO2e; qualquer benefício ambiental é hipótese futura. Os dados climáticos são parciais (4/24 circuitos) e os culturais abrangem 14/24.
-
 ## Executar no VS Code
 
 Abra a pasta que contém `otimizar_tcc.py`:
